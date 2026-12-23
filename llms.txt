@@ -45,7 +45,7 @@ Safety: Check with a doctor before starting if you are pregnant or have a heart,
 - [Hip flexor stretch](https://alioh.github.io/fifteen-at-home/exercises/hip-flexor-stretch/): How to do the hip flexor stretch correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: front of hip stretch.
 - [Standing toe reach](https://alioh.github.io/fifteen-at-home/exercises/standing-toe-reach/): How to do the standing toe reach correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: back of legs stretch.
 - [Common questions](https://alioh.github.io/fifteen-at-home/faq/): Clear answers about 15-minute home workouts: whether they work, how to lose belly fat, how heavy dumbbells should be, missed days and where your data is saved.
-- [About](https://alioh.github.io/fifteen-at-home/about/): Who built Fifteen at home, how the 15-minute workout plans were designed, every study used, and how your data is handled.
+- [About](https://alioh.github.io/fifteen-at-home/about/): How the 15-minute workout plans were designed, every study used, what the plans can and cannot do, and how your data is handled.
 
 ## الصفحات بالعربية
 
@@ -78,7 +78,7 @@ Safety: Check with a doctor before starting if you are pregnant or have a heart,
 - [تمرين إطالة مقدمة الورك](https://alioh.github.io/fifteen-at-home/ar/exercises/hip-flexor-stretch/): طريقة أداء تمرين إطالة مقدمة الورك بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: إطالة مقدمة الورك.
 - [تمرين لمس أصابع القدم وقوفاً](https://alioh.github.io/fifteen-at-home/ar/exercises/standing-toe-reach/): طريقة أداء تمرين لمس أصابع القدم وقوفاً بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: إطالة خلف الساقين.
 - [أسئلة شائعة](https://alioh.github.io/fifteen-at-home/ar/faq/): إجابات واضحة عن تمارين 15 دقيقة في البيت: هل تفيد، وكيف تنقص دهون البطن، وكم يكون وزن الدمبل، والأيام الفائتة، وأين تُحفظ بياناتك.
-- [عن الموقع](https://alioh.github.io/fifteen-at-home/ar/about/): من أعدّ موقع 15 دقيقة في البيت، وكيف صُممت خطط التمارين، والدراسات المستخدمة، وكيف نتعامل مع بياناتك.
+- [عن الموقع](https://alioh.github.io/fifteen-at-home/ar/about/): كيف صُممت خطط تمارين 15 دقيقة، والدراسات المستخدمة، وما الذي تستطيع الخطط تقديمه وما لا تستطيع، وكيف نتعامل مع بياناتك.
 
 ## Sources
 
