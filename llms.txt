@@ -1,0 +1,97 @@
+# Fifteen at home (15 دقيقة في البيت)
+
+> A free website with 15-minute home workouts in English and Arabic. It builds a weekly plan for losing weight or building muscle, with dumbbells or no equipment, and includes animated exercise guides, a workout timer and progress tracking saved in the browser. Built by Ali Alohali (https://alioh.com). Last reviewed 2026-12-23.
+
+> موقع مجاني لتمارين منزلية مدتها 15 دقيقة بالعربية والإنجليزية. يبني خطة أسبوعية لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات، مع رسوم متحركة لكل تمرين ومؤقت ومتابعة للتقدّم محفوظة في المتصفح. إعداد علي العوهلي (https://alioh.com). آخر مراجعة 2026-12-23.
+
+Key facts:
+- Lose-weight week: 3 strength days, 3 cardio days, 1 easy day. Build-muscle week: 4 strength days, 1 cardio day, 2 easy days.
+- Strength sessions take 14 minutes, cardio 11 and easy days 5.
+- You cannot choose where fat comes off. Belly fat falls as the whole body loses fat, mainly through food, walking and strength training.
+- Many of the studies used were small, and this exact weekly schedule has not been tested as a whole. The content has not been reviewed by a doctor or a certified trainer.
+
+Safety: Check with a doctor before starting if you are pregnant or have a heart, joint or other health condition. Stop if you feel pain or dizziness, and get medical help for chest pain, fainting or unusual breathlessness.
+
+السلامة: استشر طبيبك قبل البدء في حالة الحمل أو إذا كان لديك مرض في القلب أو المفاصل أو أي حالة صحية أخرى. توقف إذا شعرت بألم أو دوخة، واطلب المساعدة الطبية عند ألم الصدر أو الإغماء أو ضيق التنفس غير المعتاد.
+
+## Pages in English
+
+- [Home](https://alioh.github.io/fifteen-at-home/): Free 15-minute home workouts to lose weight or build muscle, with dumbbells or no equipment. Animated exercise guides, a timer and progress tracking. No sign-up.
+- [Lose weight](https://alioh.github.io/fifteen-at-home/lose-weight/): A free 15-minute home workout plan to lose weight and belly fat, with no equipment or with dumbbells. Weekly schedule, timer, food tips and the evidence behind it.
+- [Build muscle](https://alioh.github.io/fifteen-at-home/build-muscle/): A free 15-minute workout plan to build muscle at home with dumbbells or body weight. Four strength days a week, a timer, protein advice and clear progress steps.
+- [All exercises](https://alioh.github.io/fifteen-at-home/exercises/): Animated step-by-step guides to 24 home exercises, from push-ups and squats to dumbbell rows. Muscles worked, common mistakes, and easier and harder versions.
+- [Push-up](https://alioh.github.io/fifteen-at-home/exercises/push-up/): How to do a push-up correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: chest, triceps, shoulders.
+- [Squat](https://alioh.github.io/fifteen-at-home/exercises/squat/): How to do a squat correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: front of thighs, glutes.
+- [Reverse lunge](https://alioh.github.io/fifteen-at-home/exercises/reverse-lunge/): How to do a reverse lunge correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: thighs, glutes.
+- [Forearm plank](https://alioh.github.io/fifteen-at-home/exercises/plank/): How to do a forearm plank correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: abs, shoulders.
+- [Pike push-up](https://alioh.github.io/fifteen-at-home/exercises/pike-push-up/): How to do a pike push-up correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: shoulders, triceps.
+- [Split squat](https://alioh.github.io/fifteen-at-home/exercises/split-squat/): How to do a split squat correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: thighs, glutes.
+- [Glute bridge](https://alioh.github.io/fifteen-at-home/exercises/glute-bridge/): How to do a glute bridge correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: glutes, back of thighs.
+- [Floor pull-down](https://alioh.github.io/fifteen-at-home/exercises/floor-pull-down/): How to do a floor pull-down correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: upper back, rear shoulders, lower back.
+- [Goblet squat](https://alioh.github.io/fifteen-at-home/exercises/goblet-squat/): How to do a goblet squat correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: thighs, glutes, core.
+- [Dumbbell floor press](https://alioh.github.io/fifteen-at-home/exercises/dumbbell-floor-press/): How to do a dumbbell floor press correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: chest, triceps, shoulders.
+- [One-arm dumbbell row](https://alioh.github.io/fifteen-at-home/exercises/dumbbell-row/): How to do a one-arm dumbbell row correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: upper back, rear shoulders.
+- [Dumbbell Romanian deadlift](https://alioh.github.io/fifteen-at-home/exercises/dumbbell-deadlift/): How to do a dumbbell Romanian deadlift correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: back of thighs, glutes, back.
+- [Dumbbell overhead press](https://alioh.github.io/fifteen-at-home/exercises/dumbbell-overhead-press/): How to do a dumbbell overhead press correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: shoulders, triceps.
+- [Dumbbell reverse lunge](https://alioh.github.io/fifteen-at-home/exercises/dumbbell-reverse-lunge/): How to do a dumbbell reverse lunge correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: thighs, glutes.
+- [Jumping jacks](https://alioh.github.io/fifteen-at-home/exercises/jumping-jacks/): How to do jumping jacks correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: whole body warm-up.
+- [Burpee without a push-up](https://alioh.github.io/fifteen-at-home/exercises/burpee/): How to do a burpee without a push-up correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: whole body.
+- [High knees](https://alioh.github.io/fifteen-at-home/exercises/high-knees/): How to do high knees correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: hips, thighs, calves.
+- [Split squat jump](https://alioh.github.io/fifteen-at-home/exercises/split-squat-jump/): How to do a split squat jump correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: thighs, glutes, calves.
+- [Squat jump](https://alioh.github.io/fifteen-at-home/exercises/squat-jump/): How to do a squat jump correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: thighs, glutes, calves.
+- [March in place](https://alioh.github.io/fifteen-at-home/exercises/march-in-place/): How to march in place correctly: animated guide, steps, common mistakes, and easier and harder versions. Works: easy recovery.
+- [Cat-cow stretch](https://alioh.github.io/fifteen-at-home/exercises/cat-cow/): How to do the cat-cow stretch correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: spine mobility.
+- [Dead bug](https://alioh.github.io/fifteen-at-home/exercises/dead-bug/): How to do the dead bug correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: deep core.
+- [Hip flexor stretch](https://alioh.github.io/fifteen-at-home/exercises/hip-flexor-stretch/): How to do the hip flexor stretch correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: front of hip stretch.
+- [Standing toe reach](https://alioh.github.io/fifteen-at-home/exercises/standing-toe-reach/): How to do the standing toe reach correctly: animated guide, 3 steps, common mistakes, and easier and harder versions. Works: back of legs stretch.
+- [Common questions](https://alioh.github.io/fifteen-at-home/faq/): Clear answers about 15-minute home workouts: whether they work, how to lose belly fat, how heavy dumbbells should be, missed days and where your data is saved.
+- [About](https://alioh.github.io/fifteen-at-home/about/): Who built Fifteen at home, how the 15-minute workout plans were designed, every study used, and how your data is handled.
+
+## الصفحات بالعربية
+
+- [الرئيسية](https://alioh.github.io/fifteen-at-home/ar/): تمارين منزلية مجانية مدتها 15 دقيقة لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات. رسوم متحركة لكل تمرين ومؤقت ومتابعة للتقدّم، بدون تسجيل.
+- [إنقاص الوزن](https://alioh.github.io/fifteen-at-home/ar/lose-weight/): خطة تمارين منزلية مجانية مدتها 15 دقيقة لإنقاص الوزن ودهون البطن، بدون أدوات أو بالدمبل. جدول أسبوعي ومؤقت ونصائح للأكل والأدلة العلمية.
+- [بناء العضلات](https://alioh.github.io/fifteen-at-home/ar/build-muscle/): خطة تمارين مجانية مدتها 15 دقيقة لبناء العضلات في البيت بالدمبل أو بوزن الجسم. أربعة أيام قوة أسبوعياً ومؤقت ونصائح للبروتين وخطوات واضحة للتقدّم.
+- [كل التمارين](https://alioh.github.io/fifteen-at-home/ar/exercises/): أدلة متحركة خطوة بخطوة لـ 24 تمريناً منزلياً، من الضغط والسكوات إلى سحب الدمبل. العضلات العاملة والأخطاء الشائعة ونسخ أسهل وأصعب.
+- [تمرين الضغط](https://alioh.github.io/fifteen-at-home/ar/exercises/push-up/): طريقة أداء تمرين الضغط بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الصدر والترايسبس والأكتاف.
+- [تمرين السكوات (القرفصاء)](https://alioh.github.io/fifteen-at-home/ar/exercises/squat/): طريقة أداء تمرين السكوات (القرفصاء) بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الفخذ الأمامي والأرداف.
+- [تمرين الاندفاع الخلفي (لانج)](https://alioh.github.io/fifteen-at-home/ar/exercises/reverse-lunge/): طريقة أداء تمرين الاندفاع الخلفي (لانج) بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الفخذان والأرداف.
+- [تمرين البلانك](https://alioh.github.io/fifteen-at-home/ar/exercises/plank/): طريقة أداء تمرين البلانك بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: البطن والأكتاف.
+- [تمرين ضغط بايك](https://alioh.github.io/fifteen-at-home/ar/exercises/pike-push-up/): طريقة أداء تمرين ضغط بايك بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الأكتاف والترايسبس.
+- [تمرين الاندفاع الثابت (سبليت سكوات)](https://alioh.github.io/fifteen-at-home/ar/exercises/split-squat/): طريقة أداء تمرين الاندفاع الثابت (سبليت سكوات) بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الفخذان والأرداف.
+- [تمرين جسر الأرداف](https://alioh.github.io/fifteen-at-home/ar/exercises/glute-bridge/): طريقة أداء تمرين جسر الأرداف بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الأرداف والفخذ الخلفي.
+- [تمرين سحب الظهر على الأرض](https://alioh.github.io/fifteen-at-home/ar/exercises/floor-pull-down/): طريقة أداء تمرين سحب الظهر على الأرض بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: أعلى الظهر والكتف الخلفي وأسفل الظهر.
+- [تمرين سكوات جوبليت بالدمبل](https://alioh.github.io/fifteen-at-home/ar/exercises/goblet-squat/): طريقة أداء تمرين سكوات جوبليت بالدمبل بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الفخذان والأرداف والبطن.
+- [تمرين ضغط الدمبل على الأرض](https://alioh.github.io/fifteen-at-home/ar/exercises/dumbbell-floor-press/): طريقة أداء تمرين ضغط الدمبل على الأرض بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الصدر والترايسبس والأكتاف.
+- [تمرين سحب الدمبل بذراع واحدة (منشار)](https://alioh.github.io/fifteen-at-home/ar/exercises/dumbbell-row/): طريقة أداء تمرين سحب الدمبل بذراع واحدة (منشار) بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: أعلى الظهر والكتف الخلفي.
+- [تمرين الرفعة الرومانية بالدمبل](https://alioh.github.io/fifteen-at-home/ar/exercises/dumbbell-deadlift/): طريقة أداء تمرين الرفعة الرومانية بالدمبل بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الفخذ الخلفي والأرداف والظهر.
+- [تمرين ضغط الأكتاف بالدمبل](https://alioh.github.io/fifteen-at-home/ar/exercises/dumbbell-overhead-press/): طريقة أداء تمرين ضغط الأكتاف بالدمبل بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الأكتاف والترايسبس.
+- [تمرين الاندفاع الخلفي بالدمبل](https://alioh.github.io/fifteen-at-home/ar/exercises/dumbbell-reverse-lunge/): طريقة أداء تمرين الاندفاع الخلفي بالدمبل بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الفخذان والأرداف.
+- [تمرين جامبينج جاك](https://alioh.github.io/fifteen-at-home/ar/exercises/jumping-jacks/): طريقة أداء تمرين جامبينج جاك بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: إحماء للجسم كله.
+- [تمرين البيربي بدون ضغط](https://alioh.github.io/fifteen-at-home/ar/exercises/burpee/): طريقة أداء تمرين البيربي بدون ضغط بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الجسم كله.
+- [تمرين الجري في المكان مع رفع الركبتين](https://alioh.github.io/fifteen-at-home/ar/exercises/high-knees/): طريقة أداء تمرين الجري في المكان مع رفع الركبتين بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الورك والفخذان وعضلات الساق.
+- [تمرين الاندفاع مع القفز وتبديل القدمين](https://alioh.github.io/fifteen-at-home/ar/exercises/split-squat-jump/): طريقة أداء تمرين الاندفاع مع القفز وتبديل القدمين بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الفخذان والأرداف وعضلات الساق.
+- [تمرين السكوات مع القفز](https://alioh.github.io/fifteen-at-home/ar/exercises/squat-jump/): طريقة أداء تمرين السكوات مع القفز بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: الفخذان والأرداف وعضلات الساق.
+- [تمرين المشي في المكان](https://alioh.github.io/fifteen-at-home/ar/exercises/march-in-place/): طريقة أداء تمرين المشي في المكان بشكل صحيح: دليل متحرك وخطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: راحة نشطة.
+- [تمرين القطة والبقرة](https://alioh.github.io/fifteen-at-home/ar/exercises/cat-cow/): طريقة أداء تمرين القطة والبقرة بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: مرونة العمود الفقري.
+- [تمرين الحشرة الميتة (ديد باغ)](https://alioh.github.io/fifteen-at-home/ar/exercises/dead-bug/): طريقة أداء تمرين الحشرة الميتة (ديد باغ) بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: عضلات البطن العميقة.
+- [تمرين إطالة مقدمة الورك](https://alioh.github.io/fifteen-at-home/ar/exercises/hip-flexor-stretch/): طريقة أداء تمرين إطالة مقدمة الورك بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: إطالة مقدمة الورك.
+- [تمرين لمس أصابع القدم وقوفاً](https://alioh.github.io/fifteen-at-home/ar/exercises/standing-toe-reach/): طريقة أداء تمرين لمس أصابع القدم وقوفاً بشكل صحيح: دليل متحرك و3 خطوات وأخطاء شائعة ونسخ أسهل وأصعب. العضلات العاملة: إطالة خلف الساقين.
+- [أسئلة شائعة](https://alioh.github.io/fifteen-at-home/ar/faq/): إجابات واضحة عن تمارين 15 دقيقة في البيت: هل تفيد، وكيف تنقص دهون البطن، وكم يكون وزن الدمبل، والأيام الفائتة، وأين تُحفظ بياناتك.
+- [عن الموقع](https://alioh.github.io/fifteen-at-home/ar/about/): من أعدّ موقع 15 دقيقة في البيت، وكيف صُممت خطط التمارين، والدراسات المستخدمة، وكيف نتعامل مع بياناتك.
+
+## Sources
+
+- [Refalo 2024, Journal of Sports Sciences](https://doi.org/10.1080/02640414.2024.2321021): stopping 1–2 reps short of failure, trained lifters
+- [Archila 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8136567): 11-minute bodyweight cardio sessions, 19 people
+- [Wei 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10439966/): bodyweight squats compared with barbell squats, 13 women
+- [Kikuchi 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864): push-ups compared with light bench press, 18 men
+- [Steele 2022](https://doi.org/10.1080/02701367.2022.2070592): one short, hard session a week, 14,690 gym clients
+- [Morton 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/): protein and muscle gain, 49 studies
+- [Wewege 2022](https://pubmed.ncbi.nlm.nih.gov/34536199/): strength training and body fat in healthy adults
+- [Lopez 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9285060): strength training with less food, people with overweight
+- [Spot-reduction review 2022](https://doi.org/10.5114/HM.2022.110373): training one area and local fat, 13 studies
+- [Jayedi 2024, JAMA Network Open](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11672165/): aerobic exercise, weight and waist, 116 trials
+- [Resistance exercise during weight loss, 2025 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12406911/): keeping muscle while losing weight
+- [CDC: Steps for losing weight](https://www.cdc.gov/healthy-weight-growth/losing-weight): steady weight loss
+- [WHO 2020 physical activity guidelines](https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/): how much activity adults need

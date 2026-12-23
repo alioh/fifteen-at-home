@@ -1,0 +1,1075 @@
+{
+ "EX": {
+  "push": {
+   "m": [
+    "chest",
+    "tri",
+    "del"
+   ],
+   "mt": "Chest, triceps, shoulders",
+   "lv": [
+    [
+     "Incline push-up",
+     "inc",
+     1
+    ],
+    [
+     "Knee push-up",
+     "knp",
+     1
+    ],
+    [
+     "Push-up",
+     "psh",
+     1
+    ],
+    [
+     "Slow push-up, 3 s down",
+     "psh",
+     2.4
+    ],
+    [
+     "Feet-raised push-up",
+     "dec",
+     1
+    ]
+   ],
+   "s": [
+    "Hands slightly wider than your shoulders. Squeeze your glutes and brace your stomach.",
+    "Lower until your chest is just above the surface, elbows about 45° from your body.",
+    "Push away hard until your arms are straight."
+   ],
+   "w": "Hips sagging or neck reaching forward. Keep one straight line from head to heel (or knee)."
+  },
+  "squat": {
+   "m": [
+    "quad",
+    "glute"
+   ],
+   "mt": "Front of thighs, glutes",
+   "lv": [
+    [
+     "Squat to chair",
+     "chr",
+     1
+    ],
+    [
+     "Squat",
+     "sqt",
+     1
+    ],
+    [
+     "Slow squat, 3 s down",
+     "sqt",
+     2.4
+    ]
+   ],
+   "s": [
+    "Feet shoulder width, toes slightly out, arms forward for balance.",
+    "Sit back and down until your thighs are about level with the floor.",
+    "Press through your whole foot to stand tall."
+   ],
+   "w": "Heels lifting or knees falling inward. Push your knees out over your toes."
+  },
+  "lunge": {
+   "m": [
+    "quad",
+    "glute",
+    "ham"
+   ],
+   "mt": "Thighs, glutes",
+   "alt": 1,
+   "lv": [
+    [
+     "Short reverse lunge",
+     "ls",
+     1
+    ],
+    [
+     "Reverse lunge",
+     "rl",
+     1
+    ],
+    [
+     "Reverse lunge with knee drive",
+     "kd",
+     1
+    ]
+   ],
+   "s": [
+    "Stand tall and step one foot straight back.",
+    "Lower until the back knee is just above the floor.",
+    "Push through the front foot to return."
+   ],
+   "w": "Pushing off the back foot. The front leg should do the lifting."
+  },
+  "plank": {
+   "m": [
+    "abs",
+    "del"
+   ],
+   "mt": "Abs, shoulders",
+   "hold": 1,
+   "lv": [
+    [
+     "Knee plank",
+     "plkk",
+     1
+    ],
+    [
+     "Forearm plank",
+     "plk",
+     1
+    ],
+    [
+     "Long plank, elbows forward",
+     "plkl",
+     1
+    ]
+   ],
+   "s": [
+    "Elbows under your shoulders, forearms flat.",
+    "Tuck your pelvis slightly and squeeze your glutes.",
+    "Breathe slowly and hold the line."
+   ],
+   "w": "Letting the lower back dip. Rest for a few seconds, then reset."
+  },
+  "pike": {
+   "m": [
+    "del",
+    "tri"
+   ],
+   "mt": "Shoulders, triceps",
+   "lv": [
+    [
+     "Pike hold",
+     "pkh",
+     1
+    ],
+    [
+     "Pike push-up",
+     "pk",
+     1
+    ],
+    [
+     "Feet-raised pike push-up",
+     "pke",
+     1
+    ]
+   ],
+   "s": [
+    "Start in a push-up, then walk your feet in until your hips are high.",
+    "Bend your elbows and lower your head to a point in front of your hands.",
+    "Push the floor away, back to the high-hip position."
+   ],
+   "w": "Dropping flat into a normal push-up. Keep your hips high the whole time."
+  },
+  "split": {
+   "m": [
+    "quad",
+    "glute"
+   ],
+   "mt": "Thighs, glutes",
+   "alt": 1,
+   "lv": [
+    [
+     "Split squat",
+     "ss",
+     1
+    ],
+    [
+     "Slow split squat",
+     "ss",
+     2.4
+    ],
+    [
+     "Rear-foot-raised split squat",
+     "bul",
+     1
+    ]
+   ],
+   "s": [
+    "Take a long stance, back heel off the floor.",
+    "Drop straight down until the back knee is just above the floor.",
+    "Drive up through the front foot. Change legs when the timer says so."
+   ],
+   "w": "Stance too short, so the front heel lifts. Step the front foot further out."
+  },
+  "bridge": {
+   "m": [
+    "glute",
+    "ham"
+   ],
+   "mt": "Glutes, back of thighs",
+   "lv": [
+    [
+     "Glute bridge",
+     "gb",
+     1
+    ],
+    [
+     "Slow glute bridge",
+     "gb",
+     2.2
+    ],
+    [
+     "Single-leg bridge",
+     "gb1",
+     1
+    ]
+   ],
+   "s": [
+    "Lie on your back, knees bent, feet close to your hips.",
+    "Press through your heels and lift until knees, hips and shoulders line up.",
+    "Pause for a second, then lower with control."
+   ],
+   "w": "Arching the lower back at the top. Finish by squeezing your glutes."
+  },
+  "pull": {
+   "m": [
+    "back",
+    "glute"
+   ],
+   "mt": "Upper back, rear shoulders, lower back",
+   "lv": [
+    [
+     "Floor pull-down",
+     "sup",
+     1
+    ],
+    [
+     "Slow floor pull-down",
+     "sup",
+     2.4
+    ]
+   ],
+   "s": [
+    "Lie face down, arms stretched overhead, chest slightly lifted.",
+    "Pull your elbows back to your ribs as if using a pull-down bar.",
+    "Squeeze your shoulder blades, then reach forward again."
+   ],
+   "w": "Cranking the head back. Keep looking at the floor just ahead of you."
+  },
+  "gob": {
+   "wt": 1,
+   "m": [
+    "quad",
+    "glute",
+    "abs"
+   ],
+   "mt": "Thighs, glutes, core",
+   "lv": [
+    [
+     "Goblet squat",
+     "gob",
+     1
+    ],
+    [
+     "Slow goblet squat, 3 s down",
+     "gob",
+     2.4
+    ]
+   ],
+   "s": [
+    "Hold one dumbbell upright against your chest with both hands.",
+    "Sit down between your knees, chest tall, until your thighs are about level.",
+    "Press through your whole foot to stand."
+   ],
+   "w": "Letting the weight pull you forward. Keep it touching your chest."
+  },
+  "press": {
+   "wt": 1,
+   "m": [
+    "chest",
+    "tri",
+    "del"
+   ],
+   "mt": "Chest, triceps, shoulders",
+   "lv": [
+    [
+     "Dumbbell floor press",
+     "dfp",
+     1
+    ],
+    [
+     "Slow dumbbell floor press",
+     "dfp",
+     2.4
+    ]
+   ],
+   "s": [
+    "Lie on your back, knees bent, a dumbbell in each hand above your elbows.",
+    "Press straight up until your arms are straight.",
+    "Lower slowly until your upper arms touch the floor."
+   ],
+   "w": "Bouncing your elbows off the floor. Touch gently, then press."
+  },
+  "row": {
+   "wt": 1,
+   "m": [
+    "back",
+    "del"
+   ],
+   "mt": "Upper back, rear shoulders",
+   "lv": [
+    [
+     "One-arm row, hand on chair",
+     "row",
+     1
+    ],
+    [
+     "Two-arm bent-over row",
+     "row2",
+     1
+    ],
+    [
+     "Slow bent-over row",
+     "row2",
+     2.2
+    ]
+   ],
+   "s": [
+    "Lean forward with a flat back, one hand on a sturdy chair.",
+    "Pull the dumbbell toward your hip, elbow close to your side.",
+    "Lower it until your arm is straight. Change sides when the timer says so."
+   ],
+   "w": "Twisting your body to lift the weight. Only the arm moves."
+  },
+  "rdl": {
+   "wt": 1,
+   "m": [
+    "ham",
+    "glute",
+    "back"
+   ],
+   "mt": "Back of thighs, glutes, back",
+   "lv": [
+    [
+     "Dumbbell deadlift",
+     "rdl",
+     1
+    ],
+    [
+     "Slow dumbbell deadlift",
+     "rdl",
+     2.2
+    ]
+   ],
+   "s": [
+    "Stand tall, dumbbells in front of your thighs, knees slightly bent.",
+    "Push your hips straight back and slide the weights down to mid-shin.",
+    "Squeeze your glutes to stand up."
+   ],
+   "w": "Rounding your back. Go only as low as you can with a flat back."
+  },
+  "ohp": {
+   "wt": 1,
+   "m": [
+    "del",
+    "tri"
+   ],
+   "mt": "Shoulders, triceps",
+   "lv": [
+    [
+     "Dumbbell overhead press",
+     "ohp",
+     1
+    ],
+    [
+     "Slow overhead press",
+     "ohp",
+     2.2
+    ]
+   ],
+   "s": [
+    "Hold the dumbbells at shoulder height, stomach and glutes tight.",
+    "Press up until your arms are straight beside your ears.",
+    "Lower back to your shoulders with control."
+   ],
+   "w": "Leaning back. Use a lighter weight if your lower back arches."
+  },
+  "dlun": {
+   "wt": 1,
+   "m": [
+    "quad",
+    "glute",
+    "ham"
+   ],
+   "mt": "Thighs, glutes",
+   "alt": 1,
+   "lv": [
+    [
+     "Dumbbell reverse lunge",
+     "dlu",
+     1
+    ],
+    [
+     "Slow dumbbell reverse lunge",
+     "dlu",
+     2
+    ]
+   ],
+   "s": [
+    "Stand tall with a dumbbell in each hand.",
+    "Step one foot back and lower until the knee is just above the floor.",
+    "Push through the front foot to return. Change legs every rep."
+   ],
+   "w": "Leaning forward over the front knee. Keep your chest up."
+  },
+  "jacks": {
+   "m": [
+    "del",
+    "calf"
+   ],
+   "mt": "Whole body warm-up",
+   "lv": [
+    [
+     "Jumping jacks",
+     "jj",
+     1
+    ]
+   ],
+   "q": [
+    "Step jacks",
+    "sj",
+    1
+   ],
+   "s": [
+    "Stand tall, arms by your sides.",
+    "Open your feet while your arms sweep overhead.",
+    "Return softly and find a steady rhythm."
+   ],
+   "w": "Starting too fast. This is the warm-up."
+  },
+  "burpee": {
+   "m": [
+    "quad",
+    "chest",
+    "abs"
+   ],
+   "mt": "Whole body",
+   "lv": [
+    [
+     "Burpee, no push-up",
+     "bur",
+     1
+    ]
+   ],
+   "q": [
+    "Step-back burpee",
+    "burq",
+    1
+   ],
+   "s": [
+    "Squat and put your hands on the floor.",
+    "Send your feet back to a push-up position, then bring them in.",
+    "Stand up tall, or finish with a small jump."
+   ],
+   "w": "Hips dropping when your feet go back. Brace before you kick."
+  },
+  "knees": {
+   "m": [
+    "quad",
+    "abs",
+    "calf"
+   ],
+   "mt": "Hips, thighs, calves",
+   "lv": [
+    [
+     "High knees",
+     "hk",
+     1
+    ]
+   ],
+   "q": [
+    "Fast march",
+    "mar",
+    0.6
+   ],
+   "s": [
+    "Run on the spot on the balls of your feet.",
+    "Bring each knee toward hip height.",
+    "Swing your arms to keep the pace."
+   ],
+   "w": "Leaning back. Stay tall."
+  },
+  "sjump": {
+   "m": [
+    "quad",
+    "glute",
+    "calf"
+   ],
+   "mt": "Thighs, glutes, calves",
+   "lv": [
+    [
+     "Split squat jump",
+     "ssj",
+     1
+    ]
+   ],
+   "q": [
+    "Alternating reverse lunge",
+    "alt",
+    0.8
+   ],
+   "s": [
+    "Drop into a split squat.",
+    "Jump and swap your legs in the air.",
+    "Land softly and go straight into the next rep."
+   ],
+   "w": "Landing stiff-legged. Bend to absorb it, or choose the quiet version."
+  },
+  "jump": {
+   "m": [
+    "quad",
+    "glute",
+    "calf"
+   ],
+   "mt": "Thighs, glutes, calves",
+   "lv": [
+    [
+     "Squat jump",
+     "sqj",
+     1
+    ]
+   ],
+   "q": [
+    "Squat to calf raise",
+    "sqc",
+    1
+   ],
+   "s": [
+    "Squat with your arms back.",
+    "Drive up and swing your arms overhead.",
+    "Land quietly and sink into the next squat."
+   ],
+   "w": "Knees falling inward on landing."
+  },
+  "march": {
+   "m": [
+    "quad"
+   ],
+   "mt": "Easy recovery",
+   "lv": [
+    [
+     "March in place",
+     "mar",
+     1
+    ]
+   ],
+   "s": [
+    "Walk on the spot.",
+    "Breathe in through your nose and slow your breathing."
+   ],
+   "w": "Stopping completely. Keep moving gently."
+  },
+  "cat": {
+   "m": [
+    "back",
+    "abs"
+   ],
+   "mt": "Spine mobility",
+   "lv": [
+    [
+     "Cat-cow",
+     "cat",
+     1
+    ]
+   ],
+   "s": [
+    "Hands under shoulders, knees under hips.",
+    "Round your back up as you breathe out.",
+    "Let your chest drop forward as you breathe in."
+   ],
+   "w": "Rushing. Take about four seconds each way."
+  },
+  "bug": {
+   "m": [
+    "abs"
+   ],
+   "mt": "Deep core",
+   "lv": [
+    [
+     "Dead bug",
+     "bug",
+     1
+    ]
+   ],
+   "s": [
+    "Lie on your back, arms up, knees over hips.",
+    "Reach one leg and the opposite arm away.",
+    "Return and change sides, lower back pressed down."
+   ],
+   "w": "Lower back lifting. Make the reach shorter."
+  },
+  "hipf": {
+   "m": [
+    "quad"
+   ],
+   "mt": "Front of hip stretch",
+   "alt": 1,
+   "lv": [
+    [
+     "Hip flexor stretch",
+     "hfs",
+     1
+    ]
+   ],
+   "s": [
+    "Kneel on one knee, other foot in front.",
+    "Tuck your pelvis, then shift gently forward.",
+    "Hold and breathe. Change sides halfway."
+   ],
+   "w": "Arching the lower back instead of moving the hip."
+  },
+  "fold": {
+   "m": [
+    "ham",
+    "calf"
+   ],
+   "mt": "Back of legs stretch",
+   "lv": [
+    [
+     "Standing toe reach",
+     "fld",
+     1
+    ]
+   ],
+   "s": [
+    "Reach up tall, then hinge at your hips.",
+    "Let your arms hang toward your toes, knees soft.",
+    "Roll up slowly."
+   ],
+   "w": "Bouncing or forcing the stretch."
+  }
+ },
+ "VID": {
+  "inc": "cfns5VDVVvk",
+  "knp": "lFR1GWy1Dcs",
+  "psh": "WDIpL0pjun0",
+  "dec": "4aUUcfwyfE0",
+  "chr": "9FwV5CKn9-Y",
+  "sqt": "ZLJBfYF_oO0",
+  "ls": "-HjB2x75haE",
+  "rl": "-HjB2x75haE",
+  "kd": "kr0y8Ohighs",
+  "ss": "4aqrcebiFZo",
+  "bul": "oGTVhFgRnes",
+  "plk": "Gg1Hh99hHa0",
+  "plkk": "Vayu4fBonwU",
+  "plkl": "yN6Mh9tB_dc",
+  "pkh": "XckEEwa1BPI",
+  "pk": "XckEEwa1BPI",
+  "pke": "GoMrYWx6Cy8",
+  "gb": "KI6fjDqGZh4",
+  "gb1": "3NXv0Nany-Q",
+  "sup": "cAosFAeKzdU",
+  "gob": "3O77G_yiFUw",
+  "row": "ZRSGpBUVcNw",
+  "row2": "8yqWpLd_b6Y",
+  "rdl": "hQgFixeXdZo",
+  "dfp": "T0Y3OBF1bNI",
+  "ohp": "Did01dFR3Lk",
+  "dlu": "Q2k3kYbtOcI",
+  "jj": "Nm3cNG94bEs",
+  "sj": "1viJmu-fipI",
+  "bur": "CqJ947Bj2Zg",
+  "burq": "IoZ7MGp3aa8",
+  "hk": "WofWmk-4qU4",
+  "mar": "-aQbL65YHR0",
+  "ssj": "FyxFYIV8wKU",
+  "alt": "WZ7Vm7zeQh8",
+  "sqj": "tZSYZdtbONc",
+  "sqc": "OSwEQ278RP0",
+  "cat": "1Y0YjXS9sKI",
+  "bug": "bxn9FBrt4-A",
+  "fld": "7p_ksNQIeuY",
+  "hfs": "qWMXPKLFF2A"
+ },
+ "AR": {
+  "Fifteen at home": "15 دقيقة في البيت",
+  "Simple home workouts for losing weight or building muscle, with dumbbells or no equipment.": "تمارين منزلية بسيطة لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات.",
+  "Start": "ابدأ",
+  "Change my plan": "غيّر خطتي",
+  "Day of the week": "يوم الأسبوع",
+  "Animated figure performing today's exercises": "رسم متحرك يؤدي تمارين اليوم",
+  "Today's checklist": "قائمة اليوم",
+  "Workout": "التمرين",
+  "Workout done": "تم التمرين",
+  "Walk done": "تم المشي",
+  "Food done": "تم الالتزام بالأكل",
+  "Brisk walk": "مشي سريع",
+  "+10 min": "+10 دقائق",
+  "+30 min": "+30 دقيقة",
+  "Undo": "تراجع",
+  "Food": "الأكل",
+  "Red marks the muscles doing the work. Tap a figure for steps and a video.": "اللون الأحمر يوضح العضلات العاملة. اضغط على أي رسم لعرض الخطوات والفيديو.",
+  "Your progress": "تقدّمك",
+  "sessions in the last 4 weeks": "عدد الجلسات في آخر 4 أسابيع",
+  "Tap a day to add or remove a session.": "اضغط على أي يوم لإضافة جلسة أو حذفها.",
+  "Weekly check-in": "القياس الأسبوعي",
+  "Weight, kg": "الوزن (كغ)",
+  "Waist, cm": "الخصر (سم)",
+  "Push-ups, max reps": "أقصى عدد ضغط",
+  "Plank, seconds": "البلانك (ثانية)",
+  "Save check-in": "احفظ القياس",
+  "Fill in what you like. Measure your waist midway between your lowest rib and the top of your hip, after breathing out.": "املأ ما تريد فقط. قِس خصرك في المنتصف بين آخر ضلع وأعلى عظم الحوض، بعد إخراج النفس.",
+  "Your data: backup, restore, erase": "بياناتك: نسخ احتياطي واستعادة وحذف",
+  "Everything is saved only in this browser on this device. Clearing your browser data deletes it, so copy a backup now and then.": "كل شيء محفوظ في هذا المتصفح على هذا الجهاز فقط. مسح بيانات المتصفح يحذفه، لذلك انسخ نسخة احتياطية من وقت لآخر.",
+  "Copy backup": "انسخ نسخة احتياطية",
+  "Erase everything": "احذف كل شيء",
+  "Paste a backup to restore it": "الصق النسخة الاحتياطية لاستعادتها",
+  "Restore": "استعادة",
+  "Three rules": "ثلاث قواعد",
+  "Stop with 1–3 good reps left": "توقف قبل التعب التام بـ 1 إلى 3 تكرارات",
+  "Hard enough to work, easy enough to keep good form.": "صعب بما يكفي ليفيدك، وسهل بما يكفي لتحافظ على الأداء الصحيح.",
+  "Move up when it gets easy": "زد الصعوبة عندما يسهل التمرين",
+  "Rate each exercise after a strength session. The page then tells you to go heavier or harder.": "قيّم كل تمرين بعد جلسة القوة، ثم تخبرك الصفحة متى تزيد الوزن أو الصعوبة.",
+  "Losing belly fat": "التخلص من دهون البطن",
+  "Your whole body loses fat, belly included": "الدهون تنقص من الجسم كله، ومنه البطن",
+  "Belly exercises build the muscle underneath, but they don't choose where fat comes off.": "تمارين البطن تقوّي العضلة تحت الدهون، لكنها لا تحدد من أين تنقص الدهون.",
+  "13 studies": "13 دراسة",
+  "Walk 150 minutes a week or more": "امشِ 150 دقيقة أسبوعياً أو أكثر",
+  "That is about where clear waist changes start in adults with overweight.": "عند هذا الحد تقريباً يبدأ الفرق الواضح في الخصر لدى البالغين ذوي الوزن الزائد.",
+  "116 trials": "116 تجربة",
+  "Strength training protects muscle": "تمارين القوة تحمي العضلات",
+  "When you eat less, it helps more of the lost weight come from fat.": "عندما تأكل أقل، تساعد على أن يكون معظم ما تفقده من الدهون.",
+  "2025 review": "مراجعة 2025",
+  "Aim for 0.5–1 kg a week": "استهدف نصف كيلو إلى كيلو في الأسبوع",
+  "People who lose weight steadily are more likely to keep it off.": "من ينقص وزنه بالتدريج يحافظ على النتيجة غالباً.",
+  "Building muscle": "بناء العضلات",
+  "Home exercises work": "تمارين البيت فعّالة",
+  "Eight weeks of hard push-ups built about as much chest muscle as light bench pressing, in a small study.": "في دراسة صغيرة، ثمانية أسابيع من الضغط الجاد بنت عضلات الصدر بقدر تمرين البنش الخفيف تقريباً.",
+  "Protein helps, up to a point": "البروتين يفيد إلى حد معيّن",
+  "Gains stop improving beyond about 1.6 g per kg of body weight a day.": "لا تزيد الفائدة بعد نحو 1.6 غرام لكل كيلو من وزنك يومياً.",
+  "49 studies": "49 دراسة",
+  "Keep making it harder": "استمر في زيادة الصعوبة",
+  "Add weight or pick the next level as soon as a set feels easy.": "زد الوزن أو اختر المستوى التالي عندما تصبح الجولة سهلة.",
+  "Expect fast gains early": "التقدم سريع في البداية",
+  "Gym clients doing one short, hard session a week got 30–50% stronger in their first year, then slowed down.": "متدربون أدّوا جلسة واحدة قصيرة وجادة أسبوعياً زادت قوتهم 30 إلى 50% في السنة الأولى، ثم تباطأ التقدم.",
+  "14,690 people": "14,690 شخصاً",
+  "Before you start": "قبل أن تبدأ",
+  "Stop and get medical help for chest pain, fainting or unusual breathlessness.": "توقف واطلب المساعدة الطبية إذا شعرت بألم في الصدر أو إغماء أو ضيق تنفس غير معتاد.",
+  "See a doctor first if you have a heart condition, high blood pressure, a recent injury or surgery, or are pregnant. The same goes if you take medicine for diabetes or blood pressure and plan to lose weight, because doses may need to change.": "استشر طبيبك أولاً إذا كان لديك مرض في القلب أو ارتفاع في ضغط الدم أو إصابة أو عملية حديثة، أو في حالة الحمل. وكذلك إذا كنت تتناول أدوية السكري أو الضغط وتنوي إنقاص وزنك، فقد تحتاج الجرعات إلى تعديل.",
+  "This plan is for adults, and isn't suitable if you have had an eating disorder. Sharp joint pain means choose an easier version or skip the move. Push chairs against a wall before you use them.": "هذه الخطة للبالغين، ولا تناسب من سبق أن عانى من اضطراب في الأكل. إذا شعرت بألم حاد في المفصل فاختر نسخة أسهل أو اترك التمرين. أسند الكرسي إلى الجدار قبل استخدامه.",
+  "Show the studies behind the plan ▾": "اعرض الدراسات وراء الخطة ▾",
+  "Cardio day:": "يوم الكارديو:",
+  "copies an 11-minute session done three times a week. Aerobic fitness rose about 7% in 6 weeks, in 19 people.": "مأخوذ من جلسة مدتها 11 دقيقة ثلاث مرات أسبوعياً. زادت اللياقة الهوائية نحو 7% في 6 أسابيع لدى 19 شخصاً.",
+  "Stopping short of failure:": "التوقف قبل التعب التام:",
+  "1–2 reps left built about as much thigh muscle as going all the way, in trained lifters.": "التوقف قبل التعب التام بتكرار أو تكرارين بنى عضلات الفخذ بقدر الوصول إليه تقريباً، لدى متدربين.",
+  "Bodyweight legs:": "تمارين الأرجل بوزن الجسم:",
+  "6 weeks of harder and harder squats matched barbell squats for strength and muscle, in 13 women.": "6 أسابيع من السكوات المتدرج الصعوبة ساوت السكوات بالبار في القوة والعضلات، لدى 13 امرأة.",
+  "Fat loss:": "فقدان الدهون:",
+  "strength training alone cut body fat by about 1.5 points on average.": "تمارين القوة وحدها خفّضت نسبة الدهون نحو 1.5 نقطة في المتوسط.",
+  "With less food it was about 3.8 points, in people with overweight.": "ومع تقليل الأكل نحو 3.8 نقطة، لدى أشخاص وزنهم زائد.",
+  "Weekly activity:": "النشاط الأسبوعي:",
+  "150–300 minutes at a moderate pace, plus muscle work.": "من 150 إلى 300 دقيقة بشدة متوسطة، مع تمارين للعضلات.",
+  "WHO": "منظمة الصحة العالمية",
+  "Limits:": "حدود الخطة:",
+  "many of these studies were small, and this exact weekly schedule hasn't been tested as a whole. Without dumbbells, your upper back gets less work than your chest.": "كثير من هذه الدراسات صغير، وهذا الجدول الأسبوعي نفسه لم يُختبر كاملاً. وبدون دمبل يأخذ أعلى الظهر تمريناً أقل من الصدر.",
+  "Sections": "الأقسام",
+  "Today": "اليوم",
+  "Progress": "التقدّم",
+  "Tips": "نصائح",
+  "Set up your plan": "جهّز خطتك",
+  "What do you want most?": "ما هدفك الأول؟",
+  "Lose weight and belly fat": "إنقاص الوزن ودهون البطن",
+  "Build muscle": "بناء العضلات",
+  "What do you have?": "ما المتوفر لديك؟",
+  "Dumbbells": "دمبل",
+  "No equipment": "بدون أدوات",
+  "How fit are you now?": "ما مستواك الآن؟",
+  "New to this": "مبتدئ",
+  "Some training": "تدربت قليلاً",
+  "Strong": "قوي",
+  "Cardio days": "أيام الكارديو",
+  "Quiet, no jumps": "هادئ بدون قفز",
+  "With jumps": "مع القفز",
+  "Your height in cm (optional, sets a waist target)": "طولك بالسنتيمتر (اختياري، لتحديد هدف الخصر)",
+  "Show my plan": "اعرض خطتي",
+  "Close": "إغلاق",
+  "Slow motion": "حركة بطيئة",
+  "Watch a real person do it": "شاهد شخصاً يؤدي التمرين",
+  "Videos open on YouTube and need internet.": "يفتح الفيديو في يوتيوب، والشرح باللغة الإنجليزية.",
+  "How to do it": "طريقة الأداء",
+  "Common mistake": "خطأ شائع",
+  "Sound": "الصوت",
+  "End": "إنهاء",
+  "Exercise demonstration": "عرض التمرين",
+  "Back": "السابق",
+  "Pause": "إيقاف",
+  "Resume": "متابعة",
+  "Skip": "تخطي",
+  "Rate the workout": "قيّم التمرين",
+  "Session done": "انتهت الجلسة",
+  "How many more good reps could you have done in the last set?": "كم تكراراً صحيحاً إضافياً كنت تستطيع في آخر جولة؟",
+  "Save": "حفظ",
+  "Go heavier than {0} kg": "اختر أثقل من {0} كغ",
+  "Try a heavier dumbbell": "جرّب دمبل أثقل",
+  "{0} kg": "{0} كغ",
+  "Pick a weight you can lift 8–15 times": "اختر وزناً ترفعه 8 إلى 15 مرة",
+  "Effort {0} of 5": "المجهود {0} من 5",
+  "Recover": "استرح بالمشي",
+  "Cool-down": "تهدئة",
+  "Warm-up": "إحماء",
+  "Mobility": "مرونة",
+  "Round {0} of 3": "الجولة {0} من 3",
+  "Sun": "أحد",
+  "Mon": "اثنين",
+  "Tue": "ثلاثاء",
+  "Wed": "أربعاء",
+  "Thu": "خميس",
+  "Fri": "جمعة",
+  "Sat": "سبت",
+  "Str A": "قوة أ",
+  "Str B": "قوة ب",
+  "Cardio": "كارديو",
+  "Easy": "خفيف",
+  "{0}: {1}, {2} {3}": "{0}: {1}، {2} {3}",
+  "{0} exercises": "تمارين {0}",
+  "{0}, {1} {2}. Ticks itself when you finish.": "{0}، {1} {2}. تُعلَّم تلقائياً عند الانتهاء.",
+  "{0} of {1} minutes today": "{0} من {1} دقيقة اليوم",
+  "{0} of {1} minutes this week. Fast enough to talk but not sing.": "{0} من {1} دقيقة هذا الأسبوع. بسرعة تسمح لك بالكلام لا بالغناء.",
+  "Strength A": "القوة أ",
+  "Strength B": "القوة ب",
+  "Easy day": "اليوم الخفيف",
+  "Whole body, three rounds. You switch muscles each time, so one rests while the next works.": "الجسم كله في ثلاث جولات. تنتقل بين العضلات، فترتاح واحدة بينما تعمل الأخرى.",
+  "Whole body, three rounds, with different moves from Strength A.": "الجسم كله في ثلاث جولات، بحركات مختلفة عن القوة أ.",
+  "Five one-minute efforts with easy marching between, like the session that raised fitness 7% in six weeks.": "خمسة مجهودات مدة كل منها دقيقة، بينها مشي خفيف في المكان، مثل الجلسة التي رفعت اللياقة 7% في ستة أسابيع.",
+  "Gentle mobility. A good day for a longer walk.": "تمارين مرونة خفيفة. يوم مناسب لمشي أطول.",
+  "Eat a little less, not nothing": "كُل أقل قليلاً، ولا تجوّع نفسك",
+  "Eat enough to grow": "كُل ما يكفي لبناء العضلات",
+  "Food drives most of the weight loss, and training keeps the muscle. Aim for 0.5–1 kg a week. Faster than that costs muscle.": "معظم نقص الوزن يأتي من الأكل، والتمرين يحافظ على العضلات. استهدف نصف كيلو إلى كيلو أسبوعياً، فالأسرع من ذلك يُفقدك عضلات.",
+  "Muscle needs protein, food and sleep. Without them, more sets will not help much.": "العضلات تحتاج إلى البروتين والأكل والنوم. بدونها لن تفيدك الجولات الإضافية كثيراً.",
+  "Aim for about {0} g of protein today, unless you have kidney disease.": "استهدف نحو {0} غرام بروتين اليوم، إلا إذا كان لديك مرض في الكلى.",
+  "Fill half your plate with vegetables or salad.": "املأ نصف طبقك بالخضار أو السلطة.",
+  "Have protein at each meal: eggs, fish, chicken, yoghurt or lentils.": "تناول البروتين في كل وجبة: بيض أو سمك أو دجاج أو زبادي أو عدس.",
+  "Drink water, not juice or soft drinks.": "اشرب الماء بدل العصير والمشروبات الغازية.",
+  "Serve one plate, and skip seconds.": "اكتفِ بطبق واحد دون إعادة التعبئة.",
+  "Eat three meals and one or two snacks. Skipped meals cost muscle.": "تناول ثلاث وجبات ووجبة خفيفة أو اثنتين. تفويت الوجبات يضر عضلاتك.",
+  "Weight should creep up slowly. If it stalls for weeks, eat a little more.": "يجب أن يزيد وزنك ببطء. إذا ثبت لأسابيع فكُل أكثر قليلاً.",
+  "Do your first check-in today. It is the number you will beat.": "سجّل أول قياس اليوم، فهو الرقم الذي ستتفوق عليه.",
+  "Your next check-in is due.": "حان موعد قياسك التالي.",
+  "Next check-in: {0}, in the morning before eating.": "القياس التالي: {0}، صباحاً قبل الأكل.",
+  "{0} {1} since {2}": "{0} {1} منذ {2}",
+  "Starting point, {0}": "نقطة البداية، {0}",
+  "Weight": "الوزن",
+  "Waist": "الخصر",
+  "kg": "كغ",
+  "cm": "سم",
+  "s": "ث",
+  ". Healthy target: under {0} cm, half your height": ". الهدف الصحي: أقل من {0} سم، أي نصف طولك",
+  "Push-ups": "الضغط",
+  "Plank": "البلانك",
+  "Delete latest check-in": "احذف آخر قياس",
+  "You are losing weight faster than advised. Eat a bit more, and see a doctor if you did not intend this.": "وزنك ينقص أسرع من الموصى به. كُل أكثر قليلاً، وراجع الطبيب إذا لم تكن تقصد ذلك.",
+  "Your weight is below the healthy range for your height. Please don't try to lose more, and talk to a doctor.": "وزنك أقل من المعدل الصحي لطولك. لا تحاول إنقاصه أكثر، وتحدث مع طبيب.",
+  "Backup copied. Paste it into a note to keep it.": "تم نسخ النسخة الاحتياطية. الصقها في ملاحظة لتحتفظ بها.",
+  "Copy the text in the box and keep it in a note.": "انسخ النص من المربع واحفظه في ملاحظة.",
+  "Backup restored.": "تمت الاستعادة.",
+  "That text is not a backup from this page.": "هذا النص ليس نسخة احتياطية من هذه الصفحة.",
+  "Tap again to erase": "اضغط مرة أخرى للحذف",
+  "Everything erased.": "تم حذف كل شيء.",
+  "Enter at least one number.": "أدخل رقماً واحداً على الأقل.",
+  "Check-in deleted.": "تم حذف القياس.",
+  "Saved in this browser.": "تم الحفظ في هذا المتصفح.",
+  "Your browser is blocking storage, so this will be lost when you close the page.": "متصفحك يمنع التخزين، لذلك ستضيع البيانات عند إغلاق الصفحة.",
+  "Animated {0}": "رسم متحرك: {0}",
+  "Your level, easiest first": "مستواك، من الأسهل إلى الأصعب",
+  "Rest. Next: {0}": "راحة. التالي: {0}",
+  "Hold a straight line. Breathe.": "حافظ على استقامة جسمك وتنفّس.",
+  "Challenging pace you can keep for the full minute.": "سرعة صعبة تستطيع الاستمرار عليها دقيقة كاملة.",
+  "Change legs every rep. Stop with 1–3 good reps left.": "بدّل الرجل في كل تكرار. توقف قبل التعب التام بـ 1 إلى 3 تكرارات.",
+  "Stop with 1–3 good reps left.": "توقف قبل التعب التام بـ 1 إلى 3 تكرارات.",
+  "Change sides now.": "بدّل الجهة الآن.",
+  "Change legs now.": "بدّل الرجل الآن.",
+  "Easy hold": "ثبات سهل",
+  "Easy, 4+": "سهل، 4 فأكثر",
+  "1–3, right": "1 إلى 3، مناسب",
+  "Too hard": "صعب جداً",
+  "Weight?": "الوزن؟",
+  "Less weight": "وزن أقل",
+  "More weight": "وزن أكثر",
+  "Chest, triceps, shoulders": "الصدر والترايسبس والأكتاف",
+  "Front of thighs, glutes": "الفخذ الأمامي والأرداف",
+  "Thighs, glutes": "الفخذان والأرداف",
+  "Abs, shoulders": "البطن والأكتاف",
+  "Shoulders, triceps": "الأكتاف والترايسبس",
+  "Glutes, back of thighs": "الأرداف والفخذ الخلفي",
+  "Upper back, rear shoulders, lower back": "أعلى الظهر والكتف الخلفي وأسفل الظهر",
+  "Thighs, glutes, core": "الفخذان والأرداف والبطن",
+  "Upper back, rear shoulders": "أعلى الظهر والكتف الخلفي",
+  "Back of thighs, glutes, back": "الفخذ الخلفي والأرداف والظهر",
+  "Whole body warm-up": "إحماء للجسم كله",
+  "Whole body": "الجسم كله",
+  "Hips, thighs, calves": "الورك والفخذان وعضلات الساق",
+  "Thighs, glutes, calves": "الفخذان والأرداف وعضلات الساق",
+  "Easy recovery": "راحة نشطة",
+  "Spine mobility": "مرونة العمود الفقري",
+  "Deep core": "عضلات البطن العميقة",
+  "Front of hip stretch": "إطالة مقدمة الورك",
+  "Back of legs stretch": "إطالة خلف الساقين",
+  "Incline push-up": "ضغط مائل",
+  "Knee push-up": "ضغط على الركبتين",
+  "Push-up": "تمرين الضغط",
+  "Slow push-up, 3 s down": "ضغط بطيء، 3 ثوانٍ للنزول",
+  "Feet-raised push-up": "ضغط مع رفع القدمين",
+  "Squat to chair": "سكوات إلى الكرسي",
+  "Squat": "سكوات (قرفصاء)",
+  "Slow squat, 3 s down": "سكوات بطيء، 3 ثوانٍ للنزول",
+  "Short reverse lunge": "اندفاع خلفي قصير",
+  "Reverse lunge": "اندفاع خلفي (لانج)",
+  "Reverse lunge with knee drive": "اندفاع خلفي مع رفع الركبة",
+  "Knee plank": "بلانك على الركبتين",
+  "Forearm plank": "بلانك على الساعدين",
+  "Long plank, elbows forward": "بلانك طويل، المرفقان للأمام",
+  "Pike hold": "الثبات في وضع بايك",
+  "Pike push-up": "ضغط بايك (الورك مرتفع)",
+  "Feet-raised pike push-up": "ضغط بايك مع رفع القدمين",
+  "Split squat": "اندفاع ثابت (سبليت سكوات)",
+  "Slow split squat": "اندفاع ثابت بطيء",
+  "Rear-foot-raised split squat": "سكوات بلغاري",
+  "Glute bridge": "جسر الأرداف",
+  "Slow glute bridge": "جسر الأرداف البطيء",
+  "Single-leg bridge": "جسر برجل واحدة",
+  "Floor pull-down": "سحب الظهر على الأرض",
+  "Slow floor pull-down": "سحب الظهر البطيء على الأرض",
+  "Goblet squat": "سكوات جوبليت بالدمبل",
+  "Slow goblet squat, 3 s down": "سكوات جوبليت بطيء، 3 ثوانٍ للنزول",
+  "Dumbbell floor press": "ضغط الدمبل على الأرض",
+  "Slow dumbbell floor press": "ضغط الدمبل البطيء على الأرض",
+  "One-arm row, hand on chair": "سحب الدمبل بذراع واحدة (منشار)",
+  "Two-arm bent-over row": "سحب الدمبل بالذراعين مع الانحناء",
+  "Slow bent-over row": "سحب الدمبل البطيء مع الانحناء",
+  "Dumbbell deadlift": "الرفعة الرومانية بالدمبل",
+  "Slow dumbbell deadlift": "الرفعة الرومانية البطيئة بالدمبل",
+  "Dumbbell overhead press": "ضغط الأكتاف بالدمبل",
+  "Slow overhead press": "ضغط الأكتاف البطيء بالدمبل",
+  "Dumbbell reverse lunge": "اندفاع خلفي بالدمبل (لانج)",
+  "Slow dumbbell reverse lunge": "اندفاع خلفي بطيء بالدمبل",
+  "Jumping jacks": "جامبينج جاك",
+  "Step jacks": "جامبينج جاك بدون قفز",
+  "Burpee, no push-up": "بيربي بدون ضغط",
+  "Step-back burpee": "بيربي بالخطوات بدون قفز",
+  "High knees": "الجري في المكان مع رفع الركبتين",
+  "Fast march": "مشي سريع في المكان",
+  "Split squat jump": "اندفاع مع القفز وتبديل القدمين",
+  "Alternating reverse lunge": "اندفاع خلفي بالتبادل",
+  "Squat jump": "سكوات مع القفز",
+  "Squat to calf raise": "سكوات مع رفع الكعبين",
+  "March in place": "مشي في المكان",
+  "Cat-cow": "تمرين القطة والبقرة",
+  "Dead bug": "الحشرة الميتة (ديد باغ)",
+  "Hip flexor stretch": "إطالة مقدمة الورك",
+  "Standing toe reach": "لمس أصابع القدم وقوفاً",
+  "Hands slightly wider than your shoulders. Squeeze your glutes and brace your stomach.": "ضع يديك أوسع قليلاً من كتفيك، وشد الأرداف والبطن.",
+  "Lower until your chest is just above the surface, elbows about 45° from your body.": "انزل حتى يقترب صدرك من السطح، والمرفقان بزاوية 45° تقريباً عن جسمك.",
+  "Push away hard until your arms are straight.": "ادفع بقوة حتى تستقيم ذراعاك.",
+  "Hips sagging or neck reaching forward. Keep one straight line from head to heel (or knee).": "هبوط الورك أو مد الرقبة للأمام. اجعل جسمك خطاً مستقيماً من الرأس إلى الكعب (أو الركبة).",
+  "Feet shoulder width, toes slightly out, arms forward for balance.": "القدمان بعرض الكتفين، والأصابع للخارج قليلاً، والذراعان للأمام للتوازن.",
+  "Sit back and down until your thighs are about level with the floor.": "انزل بوركك للخلف حتى يصبح فخذاك موازيين للأرض تقريباً.",
+  "Press through your whole foot to stand tall.": "ادفع بكامل قدمك حتى تقف مستقيماً.",
+  "Heels lifting or knees falling inward. Push your knees out over your toes.": "ارتفاع الكعبين أو ميل الركبتين للداخل. وجّه ركبتيك باتجاه أصابع قدميك.",
+  "Stand tall and step one foot straight back.": "قف مستقيماً وارجع بقدم واحدة إلى الخلف.",
+  "Lower until the back knee is just above the floor.": "انزل حتى تقترب الركبة الخلفية من الأرض.",
+  "Push through the front foot to return.": "ادفع بالقدم الأمامية للعودة.",
+  "Pushing off the back foot. The front leg should do the lifting.": "الدفع بالقدم الخلفية. الرجل الأمامية هي التي ترفعك.",
+  "Elbows under your shoulders, forearms flat.": "المرفقان تحت الكتفين والساعدان على الأرض.",
+  "Tuck your pelvis slightly and squeeze your glutes.": "شد بطنك وأردافك حتى لا يتقوّس أسفل ظهرك.",
+  "Breathe slowly and hold the line.": "تنفّس ببطء وحافظ على استقامة جسمك.",
+  "Letting the lower back dip. Rest for a few seconds, then reset.": "هبوط أسفل الظهر. استرح ثواني ثم عد إلى الوضع الصحيح.",
+  "Start in a push-up, then walk your feet in until your hips are high.": "ابدأ بوضع الضغط، ثم قرّب قدميك حتى يرتفع وركك.",
+  "Bend your elbows and lower your head to a point in front of your hands.": "اثنِ مرفقيك وأنزل رأسك إلى نقطة أمام يديك.",
+  "Push the floor away, back to the high-hip position.": "ادفع الأرض وارجع إلى وضع الورك المرتفع.",
+  "Dropping flat into a normal push-up. Keep your hips high the whole time.": "النزول إلى وضع الضغط العادي. أبقِ وركك مرتفعاً طوال الوقت.",
+  "Take a long stance, back heel off the floor.": "باعد بين قدميك، قدم أمام وقدم خلف، مع رفع الكعب الخلفي.",
+  "Drop straight down until the back knee is just above the floor.": "انزل عمودياً حتى تقترب الركبة الخلفية من الأرض.",
+  "Drive up through the front foot. Change legs when the timer says so.": "اصعد بدفع القدم الأمامية، وبدّل الرجل عندما ينبهك المؤقت.",
+  "Stance too short, so the front heel lifts. Step the front foot further out.": "قصر المسافة بين القدمين فيرتفع الكعب الأمامي. قدّم القدم الأمامية أكثر.",
+  "Lie on your back, knees bent, feet close to your hips.": "استلقِ على ظهرك مع ثني الركبتين وتقريب القدمين من الورك.",
+  "Press through your heels and lift until knees, hips and shoulders line up.": "ادفع بكعبيك وارفع وركك حتى تصبح الركبتان والورك والكتفان على خط واحد.",
+  "Pause for a second, then lower with control.": "توقف ثانية ثم انزل بتحكم.",
+  "Arching the lower back at the top. Finish by squeezing your glutes.": "المبالغة في تقويس أسفل الظهر في الأعلى. أنهِ الحركة بشد الأرداف.",
+  "Lie face down, arms stretched overhead, chest slightly lifted.": "استلقِ على بطنك مع مد الذراعين للأمام ورفع الصدر قليلاً.",
+  "Pull your elbows back to your ribs as if using a pull-down bar.": "اسحب مرفقيك نحو أضلاعك كأنك تسحب باراً.",
+  "Squeeze your shoulder blades, then reach forward again.": "ضم لوحي الكتف ثم مد ذراعيك من جديد.",
+  "Cranking the head back. Keep looking at the floor just ahead of you.": "رفع الرأس للخلف. انظر إلى الأرض أمامك مباشرة.",
+  "Hold one dumbbell upright against your chest with both hands.": "أمسك دمبل واحداً عمودياً على صدرك بكلتا يديك.",
+  "Sit down between your knees, chest tall, until your thighs are about level.": "انزل بين ركبتيك والصدر مرفوع حتى يصبح فخذاك موازيين للأرض تقريباً.",
+  "Press through your whole foot to stand.": "ادفع بكامل قدمك للوقوف.",
+  "Letting the weight pull you forward. Keep it touching your chest.": "ترك الوزن يسحبك للأمام. أبقِه ملامساً لصدرك.",
+  "Lie on your back, knees bent, a dumbbell in each hand above your elbows.": "استلقِ على ظهرك مع ثني الركبتين، ودمبل في كل يد فوق المرفقين.",
+  "Press straight up until your arms are straight.": "ادفع لأعلى حتى تستقيم ذراعاك.",
+  "Lower slowly until your upper arms touch the floor.": "انزل ببطء حتى يلامس العضدان الأرض.",
+  "Bouncing your elbows off the floor. Touch gently, then press.": "ارتداد المرفقين عن الأرض. المسها بلطف ثم ادفع.",
+  "Lean forward with a flat back, one hand on a sturdy chair.": "انحنِ للأمام بظهر مستقيم، ويد واحدة على كرسي ثابت.",
+  "Pull the dumbbell toward your hip, elbow close to your side.": "اسحب الدمبل نحو وركك والمرفق قريب من جسمك.",
+  "Lower it until your arm is straight. Change sides when the timer says so.": "أنزله حتى تستقيم ذراعك، وبدّل الجهة عندما ينبهك المؤقت.",
+  "Twisting your body to lift the weight. Only the arm moves.": "لف الجسم لرفع الوزن. الذراع وحدها تتحرك.",
+  "Stand tall, dumbbells in front of your thighs, knees slightly bent.": "قف مستقيماً والدمبل أمام فخذيك مع ثني الركبتين قليلاً.",
+  "Push your hips straight back and slide the weights down to mid-shin.": "ادفع وركك للخلف وأنزل الوزن قريباً من ساقيك حتى منتصفهما.",
+  "Squeeze your glutes to stand up.": "شد الأرداف لتقف.",
+  "Rounding your back. Go only as low as you can with a flat back.": "انحناء الظهر. انزل فقط بقدر ما تستطيع وظهرك مستقيم.",
+  "Hold the dumbbells at shoulder height, stomach and glutes tight.": "ارفع الدمبل بمستوى الكتفين مع شد البطن والأرداف.",
+  "Press up until your arms are straight beside your ears.": "ادفع لأعلى حتى تستقيم ذراعاك بجانب أذنيك.",
+  "Lower back to your shoulders with control.": "أنزل الوزن إلى كتفيك بتحكم.",
+  "Leaning back. Use a lighter weight if your lower back arches.": "الميل للخلف. استخدم وزناً أخف إذا تقوّس أسفل ظهرك.",
+  "Stand tall with a dumbbell in each hand.": "قف مستقيماً ودمبل في كل يد.",
+  "Step one foot back and lower until the knee is just above the floor.": "ارجع بقدم إلى الخلف وانزل حتى تقترب الركبة من الأرض.",
+  "Push through the front foot to return. Change legs every rep.": "ادفع بالقدم الأمامية للعودة، وبدّل الرجل في كل تكرار.",
+  "Leaning forward over the front knee. Keep your chest up.": "الميل للأمام فوق الركبة. أبقِ صدرك مرفوعاً.",
+  "Stand tall, arms by your sides.": "قف مستقيماً والذراعان بجانبك.",
+  "Open your feet while your arms sweep overhead.": "افتح قدميك مع رفع ذراعيك فوق رأسك.",
+  "Return softly and find a steady rhythm.": "ارجع بهدوء وحافظ على إيقاع ثابت.",
+  "Starting too fast. This is the warm-up.": "البدء بسرعة كبيرة. هذا إحماء فقط.",
+  "Squat and put your hands on the floor.": "انزل بثني ركبتيك وضع يديك على الأرض.",
+  "Send your feet back to a push-up position, then bring them in.": "أرجع قدميك إلى وضع الضغط ثم أعدهما قرب يديك.",
+  "Stand up tall, or finish with a small jump.": "قف مستقيماً، أو أنهِ بقفزة صغيرة.",
+  "Hips dropping when your feet go back. Brace before you kick.": "هبوط الورك عند إرجاع القدمين. شد بطنك أولاً.",
+  "Run on the spot on the balls of your feet.": "اجرِ في مكانك على مقدمة قدميك.",
+  "Bring each knee toward hip height.": "ارفع كل ركبة نحو مستوى الورك.",
+  "Swing your arms to keep the pace.": "حرّك ذراعيك للحفاظ على السرعة.",
+  "Leaning back. Stay tall.": "الميل للخلف. ابقَ مستقيماً.",
+  "Drop into a split squat.": "قف بقدم أمام وقدم خلف، ثم انزل بثني الركبتين.",
+  "Jump and swap your legs in the air.": "اقفز وبدّل رجليك في الهواء.",
+  "Land softly and go straight into the next rep.": "اهبط بهدوء وابدأ التكرار التالي مباشرة.",
+  "Landing stiff-legged. Bend to absorb it, or choose the quiet version.": "الهبوط برجلين مشدودتين. اثنِ ركبتيك لامتصاص الهبوط، أو اختر النسخة الهادئة.",
+  "Squat with your arms back.": "انزل في السكوات والذراعان للخلف.",
+  "Drive up and swing your arms overhead.": "اصعد بقوة مع رفع ذراعيك فوق رأسك.",
+  "Land quietly and sink into the next squat.": "اهبط بهدوء وانزل في السكوات التالي.",
+  "Knees falling inward on landing.": "ميل الركبتين للداخل عند الهبوط.",
+  "Walk on the spot.": "امشِ في مكانك.",
+  "Breathe in through your nose and slow your breathing.": "خذ النفس من أنفك وهدّئ تنفسك.",
+  "Stopping completely. Keep moving gently.": "التوقف تماماً. استمر في الحركة بلطف.",
+  "Hands under shoulders, knees under hips.": "اليدان تحت الكتفين والركبتان تحت الورك.",
+  "Round your back up as you breathe out.": "قوّس ظهرك لأعلى مع إخراج النفس.",
+  "Let your chest drop forward as you breathe in.": "أنزل صدرك مع أخذ النفس.",
+  "Rushing. Take about four seconds each way.": "الاستعجال. خذ نحو أربع ثوانٍ في كل اتجاه.",
+  "Lie on your back, arms up, knees over hips.": "استلقِ على ظهرك، الذراعان لأعلى والركبتان فوق الورك.",
+  "Reach one leg and the opposite arm away.": "مد رجلاً والذراع المعاكسة بعيداً.",
+  "Return and change sides, lower back pressed down.": "ارجع وبدّل الجهة مع تثبيت أسفل الظهر على الأرض.",
+  "Lower back lifting. Make the reach shorter.": "ارتفاع أسفل الظهر عن الأرض. قلّل مسافة المد.",
+  "Kneel on one knee, other foot in front.": "انزل على ركبة واحدة والقدم الأخرى أمامك.",
+  "Tuck your pelvis, then shift gently forward.": "شد الأرداف والبطن، ثم تقدّم بوركك للأمام بلطف.",
+  "Hold and breathe. Change sides halfway.": "اثبت وتنفّس، وبدّل الجهة في منتصف الوقت.",
+  "Arching the lower back instead of moving the hip.": "تقويس أسفل الظهر بدل تحريك الورك.",
+  "Reach up tall, then hinge at your hips.": "مد ذراعيك لأعلى ثم انحنِ من الورك.",
+  "Let your arms hang toward your toes, knees soft.": "أرخِ ذراعيك نحو قدميك مع ثني الركبتين قليلاً.",
+  "Roll up slowly.": "ارجع للوقوف ببطء.",
+  "Bouncing or forcing the stretch.": "الارتداد أو إجبار الجسم على الإطالة.",
+  "▶ Watch the video": "▶ شاهد الفيديو",
+  "Fifteen at home: free 15-minute home workout plan": "15 دقيقة في البيت: خطة تمارين منزلية مجانية",
+  "Common questions": "أسئلة شائعة",
+  "All exercises, step by step ▾": "كل التمارين خطوة بخطوة ▾",
+  "Can 15 minutes of exercise a day make a difference?": "هل تفيد 15 دقيقة من التمرين يومياً؟",
+  "Yes, for strength and fitness. In small studies, hard bodyweight sessions two or three times a week improved strength or aerobic fitness within 6 to 8 weeks. For weight loss, food and walking matter more.": "نعم، للقوة واللياقة. في دراسات صغيرة، حسّنت تمارين وزن الجسم الجادة مرتين أو ثلاثاً في الأسبوع القوة أو اللياقة الهوائية خلال 6 إلى 8 أسابيع. أما لإنقاص الوزن فالأكل والمشي أهم.",
+  "How do I lose belly fat at home?": "كيف أتخلص من دهون البطن في البيت؟",
+  "You can't choose where fat comes off, so belly exercises alone won't do it. Eat a little less, walk at least 150 minutes a week, and do strength training to protect your muscle. Your waist shrinks as your whole body loses fat.": "لا يمكنك اختيار المكان الذي تنقص منه الدهون، لذلك لا تكفي تمارين البطن وحدها. كُل أقل قليلاً، وامشِ 150 دقيقة على الأقل أسبوعياً، ومارس تمارين القوة لحماية عضلاتك. ينقص خصرك عندما تنقص دهون جسمك كله.",
+  "Do I need equipment?": "هل أحتاج إلى أدوات؟",
+  "No. Choose \"No equipment\" and every workout uses your body weight, with a sturdy chair for some versions. If you have dumbbells, the plan uses them and trains your upper back better.": "لا. اختر \"بدون أدوات\" لتكون كل التمارين بوزن جسمك، مع كرسي ثابت لبعض النسخ. وإذا كان لديك دمبل فالخطة تستخدمه وتمرّن أعلى ظهرك بشكل أفضل.",
+  "What does the weekly plan look like?": "كيف تكون الخطة الأسبوعية؟",
+  "To lose weight: three strength days, three cardio days and one easy day. To build muscle: four strength days, one cardio day and two easy days. Strength takes 14 minutes, cardio 11 and easy days 5.": "لإنقاص الوزن: ثلاثة أيام قوة وثلاثة أيام كارديو ويوم خفيف. لبناء العضلات: أربعة أيام قوة ويوم كارديو ويومان خفيفان. مدة القوة 14 دقيقة والكارديو 11 دقيقة واليوم الخفيف 5 دقائق.",
+  "Is it free, and where is my data saved?": "هل الموقع مجاني، وأين تُحفظ بياناتي؟",
+  "It is free and needs no sign-up. Your weight, waist and workouts are saved only in your browser. The site uses Google Analytics to count visits.": "الموقع مجاني ولا يحتاج إلى تسجيل. وزنك وخصرك وتمارينك تُحفظ في متصفحك فقط. ويستخدم الموقع Google Analytics لإحصاء الزيارات."
+ }
+}

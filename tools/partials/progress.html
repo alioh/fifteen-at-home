@@ -1,0 +1,10 @@
+<section class="band"><div class="in"><h2>Your progress</h2><div class="prog">
+<div><p><span class="big" id="cnt">0</span> sessions in the last 4 weeks</p><div id="cal"></div><p class="mut"><small>Tap a day to add or remove a session.</small></p></div>
+<div><h3>Weekly check-in</h3><p id="due"></p>
+<form id="tf"><label>Weight, kg<input id="t-kg" inputmode="decimal" type="number" step="0.1" min="25" max="350"></label><label>Waist, cm<input id="t-waist" inputmode="decimal" type="number" step="0.1" min="30" max="250"></label><label>Push-ups, max reps<input id="t-push" inputmode="numeric" type="number" min="0" max="300"></label><label>Plank, seconds<input id="t-plank" inputmode="numeric" type="number" min="0" max="3600"></label><button>Save check-in</button></form>
+<p class="mut"><small>Fill in what you like. Measure your waist midway between your lowest rib and the top of your hip, after breathing out.</small></p>
+<p id="msg" role="status"></p><p id="warn"></p><div id="tests"></div></div>
+</div>
+<details style="margin-top:30px"><summary style="min-height:44px;cursor:pointer;font-weight:600">Your data: backup, restore, erase</summary><p>Everything is saved only in this browser on this device. Clearing your browser data deletes it, so copy a backup now and then.</p>
+<div class="row"><button id="bk">Copy backup</button><button id="er">Erase everything</button></div><label style="display:block;margin:12px 0;max-width:440px"><small>Paste a backup to restore it</small><input id="rsIn" autocomplete="off"></label><button id="rsB">Restore</button><p id="dm" role="status"></p></details>
+</div></section>

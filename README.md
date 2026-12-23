@@ -20,9 +20,9 @@ A free, simple site for training at home in about 15 minutes a day. Choose your 
 - **Today:** start a guided session with a timer, and tick off your workout, walk and food.
 - **Exercise guides:** an animated figure shows each move with the working muscles in red, plus steps, common mistakes and YouTube links.
 - **Progress:** log your weight, waist, push-ups and plank, and see how they change.
-- **Tips:** short advice for your goal, with links to the studies behind it.
+- **Guides:** plans for losing weight and building muscle, 24 exercise pages and common questions, with links to the studies behind them.
 
-Works in English and Arabic. Your data stays in your browser only and is never sent to a server. The site uses Google Analytics only to count visits.
+Works in English and Arabic. Your data stays in your browser only and is never sent to a server. The site uses Google Analytics to count visits and which features are used, without your body measurements.
 
 This is general fitness information, not medical advice. Check with a doctor first if you have a health condition.
 
@@ -30,13 +30,14 @@ This is general fitness information, not medical advice. Check with a doctor fir
 
 | File | Purpose |
 |---|---|
-| `index.html` | The complete site (data, styles and script in one file) |
-| `ar/index.html` | Arabic page, built from `index.html` |
-| `tools/` | Script that builds the Arabic page. Run `python tools/build_ar.py` after editing `index.html` |
+| `index.html`, `lose-weight/`, `build-muscle/`, `exercises/`, `faq/`, `about/` | English pages |
+| `ar/` | The same pages in Arabic |
+| `assets/` | The app (`app.js`), the animated figure (`figure.js`), styles and data |
+| `tools/` | The text and templates that build every page |
+| `sitemap.xml`, `llms.txt`, `404.html` | Files for search engines, AI assistants and missing pages |
 | `logo.svg`, `og.png` | Logo and social preview image |
-| `sitemap.xml` | List of pages for search engines |
 
-Use `?lang=en` or `?lang=ar` to open in a specific language.
+The pages are generated. To change text, edit the files in `tools/`, then run `python tools/build.py`.
 
 ## AI Disclosure
 
