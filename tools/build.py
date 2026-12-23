@@ -92,10 +92,8 @@ SAFETY = {'en': 'Check with a doctor before starting if you are pregnant or have
  'ar': 'استشر طبيبك قبل البدء في حالة الحمل أو إذا كان لديك مرض في القلب أو المفاصل أو أي حالة صحية أخرى. توقف إذا شعرت بألم أو دوخة، واطلب المساعدة الطبية عند ألم الصدر أو الإغماء أو ضيق التنفس غير المعتاد.'}
 url = lambda path, l: SITE + ('ar/' if l == 'ar' else '') + path
 PAGES = []        # (path, language, title, description, one-line name)
-GTM = '''<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f)})(window,document,'script','dataLayer','GTM-KP64NS4D');</script>
-<!-- End Google Tag Manager -->'''
-GTMBODY = '<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KP64NS4D" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>'
+GA = '''<script async src="https://www.googletagmanager.com/gtag/js?id=G-12M24FE5SC"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-12M24FE5SC');</script>'''
 VERIFY = '<meta name="google-site-verification" content="gbu-u2MGIQ5LHElnj4eJzDLq25MNBeVJpCPSyAx6qXQ">'
 stamps = json.loads(read('tools/lastmod.json')) if (ROOT / 'tools/lastmod.json').exists() else {}
 NAMES = {'': ('Home', 'الرئيسية'), 'lose-weight/': ('Lose weight', 'إنقاص الوزن'), 'build-muscle/': ('Build muscle', 'بناء العضلات'), 'exercises/': ('All exercises', 'كل التمارين'), 'faq/': ('Common questions', 'أسئلة شائعة'), 'about/': ('About', 'عن الموقع')}
@@ -129,7 +127,7 @@ def page(path, l, title, desc, h1, lead, body, graph=(), crumbs=(), data='', app
         redirect = '' if path else f"<script>if(/[?&]lang={other}/.test(location.search))location.replace('{olink}')</script>\n"
         return f'''<!DOCTYPE html>
 <html lang="{l}"{' dir="rtl"' if l == 'ar' else ''}><head><meta charset="utf-8">
-{redirect}{GTM}
+{redirect}{GA}
 {VERIFY}
 <title>{e(title)}</title>
 <meta name="description" content="{q(desc)}">
@@ -153,7 +151,6 @@ def page(path, l, title, desc, h1, lead, body, graph=(), crumbs=(), data='', app
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="{up}assets/site.css?v={ver['assets/site.css']}">
 </head><body{data}>
-{GTMBODY}
 {head}
 {body}
 {foot}
@@ -370,7 +367,7 @@ Safety: {SAFETY['en']}
 B = '/fifteen-at-home/'
 write('404.html', f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-{GTM}
+{GA}
 <title>Page not found | Fifteen at home</title>
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="{B}logo.svg">
@@ -378,7 +375,6 @@ write('404.html', f'''<!DOCTYPE html>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="{B}assets/site.css?v={ver['assets/site.css']}">
 </head><body style="padding:0">
-{GTMBODY}
 <main class="band sky head" style="min-height:100vh"><div class="in"><div class="bar1"><a class="home" href="{B}">{LOGO}<span>Fifteen at home</span></a></div>
 <h1>This page doesn't exist</h1><p class="lead">The link may be old or mistyped. Try one of these instead.</p>
 <ul class="links"><li><a href="{B}">Today's workout</a></li><li><a href="{B}exercises/">All exercises</a></li><li><a href="{B}lose-weight/">Lose weight</a></li><li><a href="{B}build-muscle/">Build muscle</a></li></ul>

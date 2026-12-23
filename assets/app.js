@@ -4,8 +4,8 @@ const {A,draw,at}=FIG,{EX,VID}=F15,PG=document.body.dataset;
 const spare={},$=i=>document.getElementById(i)||(spare[i]??=document.createElement('div'));
 const lang=document.documentElement.lang==='ar'?'ar':'en',AR=window.F15AR||{};
 const t=(k,...a)=>(AR[k]||k).replace(/\{(\d)\}/g,(_,i)=>a[i]),loc=()=>lang==='ar'?'ar-u-ca-gregory-nu-latn':'en',minW=n=>lang==='ar'?(n%100>=3&&n%100<=10?'دقائق':'دقيقة'):'minutes';
-// ---------- analytics: sent to Google Tag Manager. No weights, waist or other personal values ----------
-const track=(event,p)=>{(window.dataLayer=window.dataLayer||[]).push({event,...p})},WHERE=PG.where||'home',PLAN={A:'strength_a',B:'strength_b',C:'cardio',E:'easy'};
+// ---------- analytics: sent to Google Analytics (GA4). No weights, waist or other personal values ----------
+const track=(name,p)=>{if(typeof gtag==='function')gtag('event',name,{...p})},WHERE=PG.where||'home',PLAN={A:'strength_a',B:'strength_b',C:'cardio',E:'easy'};
 const KIND={A:{n:'Strength A',why:'Whole body, three rounds. You switch muscles each time, so one rests while the next works.',ex:['push','squat','lunge','plank'],db:['gob','press','row','plank']},
  B:{n:'Strength B',why:'Whole body, three rounds, with different moves from Strength A.',ex:['pike','split','bridge','pull'],db:['rdl','ohp','dlun','row']},
  C:{n:'Cardio',why:'Five one-minute efforts with easy marching between, like the session that raised fitness 7% in six weeks.',ex:['burpee','knees','sjump','jump']},
@@ -63,7 +63,7 @@ const all=()=>{today();prog()};
 const done=(k,kd)=>put('log',k,{date:k,at:Date.now()});
 const logged=p=>track('progress_logged',{progress_type:p,ui_location:WHERE});
 $('food').onclick=()=>{setDay({food:dayO().food?0:1});if(dayO().food)logged('food')};$('w10').onclick=()=>addW(10);$('w30').onclick=()=>addW(30);let ws=[];const addW=n=>{logged('walk');ws.push(n);setDay({walk:Math.min(1440,dayO().walk+n)})};$('wU').onclick=()=>setDay({walk:Math.max(0,dayO().walk-(ws.pop()||10))});
-const toggle=k=>{if(S.log[k])del('log',k);else{done(k);logged('workout_tick')}prog()};
+const toggle=k=>{if(S.log[k])del('log',k);else done(k);prog()};
 $('days').onclick=e=>{const b=e.target.closest('button');if(b){day=+b.dataset.d;today()}};
 $('markDone').onclick=()=>toggle(key(new Date()));$('cal').onclick=e=>{const k=e.target.dataset.k;if(k)toggle(k)};
 // ---------- setup and data ----------
