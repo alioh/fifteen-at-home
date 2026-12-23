@@ -99,7 +99,7 @@ GTMBODY = '<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GT
 VERIFY = '<meta name="google-site-verification" content="gbu-u2MGIQ5LHElnj4eJzDLq25MNBeVJpCPSyAx6qXQ">'
 stamps = json.loads(read('tools/lastmod.json')) if (ROOT / 'tools/lastmod.json').exists() else {}
 NAMES = {'': ('Home', 'الرئيسية'), 'lose-weight/': ('Lose weight', 'إنقاص الوزن'), 'build-muscle/': ('Build muscle', 'بناء العضلات'), 'exercises/': ('All exercises', 'كل التمارين'), 'faq/': ('Common questions', 'أسئلة شائعة'), 'about/': ('About', 'عن الموقع')}
-PERSON = {'@type': 'Person', '@id': SITE + 'about/#ali', 'name': 'Ali Alohali', 'url': 'https://alioh.com'}
+PERSON = {'@type': 'Organization', '@id': SITE + 'about/#author', 'name': 'alioh.com', 'url': 'https://alioh.com'}
 
 def page(path, l, title, desc, h1, lead, body, graph=(), crumbs=(), data='', app=True, dialogs='', top=None, name=None):
     "One complete page. top replaces the standard header (home only)."
@@ -112,12 +112,12 @@ def page(path, l, title, desc, h1, lead, body, graph=(), crumbs=(), data='', app
     langlink = f'<a class="btn lang" lang="{other}" hreflang="{other}" href="{olink}">{_("العربية", "English")}</a>'
     trail = [('', NAMES[''][l == 'ar']), *crumbs]
     crumb = '' if not path else f'<nav class="crumb" aria-label="{_("Breadcrumb", "مسار الصفحة")}"><ol>' + ''.join(f'<li><a href="{href(p)}">{e(n)}</a></li>' if p != path else f'<li aria-current="page">{e(n)}</li>' for p, n in trail) + '</ol></nav>'
-    by = f'<p class="by">{_("By", "إعداد")} <a href="{href("about/")}">{_("Ali Alohali", "علي العوهلي")}</a>. {_("Last reviewed:", "آخر مراجعة:")} <time datetime="{REVIEWED}">{DATE(REVIEWED, l)}</time></p>'
+    by = f'<p class="by">{_("Built by", "إعداد")} <a href="https://alioh.com">alioh.com</a> · <a href="{href("about/")}">{_("About", "عن الموقع")}</a> · {_("Last reviewed:", "آخر مراجعة:")} <time datetime="{REVIEWED}">{DATE(REVIEWED, l)}</time></p>'
     head = top(langlink, by) if top else f'''<header class="band sky head"><div class="in"><div class="bar1"><a class="home" href="{href('')}">{LOGO}<span>{BRAND[l]}</span></a>{langlink}</div>
 {crumb}<h1>{e(h1)}</h1><p class="lead">{lead}</p>{by}</div></header>'''
     foot = f'''<section class="band"><div class="in"><div class="safe"><p><b>{_("Safety first.", "السلامة أولاً.")}</b> {SAFETY[l]}</p></div></div></section>
 <footer class="band sky"><div class="in"><h2>{_("More on this site", "المزيد في الموقع")}</h2><ul class="links">''' + ''.join(f'<li><a href="{href(p)}">{e(n[l == "ar"])}</a></li>' for p, n in NAMES.items() if p != path) + f'''</ul>
-<p>{_('Built by <a href="https://alioh.com">Ali Alohali</a>. General fitness information, not medical advice.', 'من إعداد <a href="https://alioh.com">علي العوهلي</a>. معلومات رياضية عامة وليست نصيحة طبية.')}</p></div></footer>'''
+<p>{_('Built by <a href="https://alioh.com">alioh.com</a>. General fitness information, not medical advice.', 'إعداد <a href="https://alioh.com">alioh.com</a>. معلومات رياضية عامة وليست نصيحة طبية.')}</p></div></footer>'''
     cur = {'': 'today', 'exercises/': 'ex', 'faq/': 'faq'}.get(path if not path.startswith('exercises/') else 'exercises/')
     nav = f'<nav id="nav" aria-label="{_("Sections", "الأقسام")}">' + ''.join(f'<a data-n="{k}" href="{h}"{" aria-current=page" if k == cur else ""}>{n}</a>' for k, h, n in (('today', href('') if path else '#today', _('Today', 'اليوم')), ('progress', (href('') if path else '') + '#progress', _('Progress', 'التقدّم')), ('ex', href('exercises/'), _('Exercises', 'التمارين')), ('faq', href('faq/'), _('Questions', 'أسئلة')))) + '</nav>'
     def finish(mod):
@@ -133,7 +133,7 @@ def page(path, l, title, desc, h1, lead, body, graph=(), crumbs=(), data='', app
 {VERIFY}
 <title>{e(title)}</title>
 <meta name="description" content="{q(desc)}">
-<meta name="author" content="Ali Alohali">
+<meta name="author" content="alioh.com">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <link rel="canonical" href="{here}">
 <link rel="alternate" hreflang="en" href="{url(path, 'en')}">
@@ -199,7 +199,7 @@ def build(l):
 </div></header>'''
     T = _('Fifteen at home: free 15-minute home workout plan', '15 دقيقة في البيت: خطة تمارين منزلية مجانية')
     D = _('Free 15-minute home workouts to lose weight or build muscle, with dumbbells or no equipment. Animated exercise guides, a timer and progress tracking. No sign-up.', 'تمارين منزلية مجانية مدتها 15 دقيقة لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات. رسوم متحركة لكل تمرين ومؤقت ومتابعة للتقدّم، بدون تسجيل.')
-    byline = f'<p class="by">{_("By", "إعداد")} <a href="about/">{_("Ali Alohali", "علي العوهلي")}</a>. {_("Last reviewed:", "آخر مراجعة:")} <time datetime="{REVIEWED}">{DATE(REVIEWED, l)}</time></p>'
+    byline = f'<p class="by">{_("Built by", "إعداد")} <a href="https://alioh.com">alioh.com</a> · <a href="about/">{_("About", "عن الموقع")}</a> · {_("Last reviewed:", "آخر مراجعة:")} <time datetime="{REVIEWED}">{DATE(REVIEWED, l)}</time></p>'
     home = part('tasks', l) + GRID(l) + f'''<section class="band" id="how"><div class="in"><div class="txt2"><h2>{_('How the plan works', 'كيف تعمل الخطة')}</h2>
 <p>{_('You choose a goal and what you have at home, and the page builds your week. Strength days take 14 minutes: a warm-up, three rounds of four exercises, then a cool-down. Cardio days take 11 minutes and copy a session that raised aerobic fitness by about 7% in six weeks', 'تختار هدفك وما لديك في البيت، فتبني الصفحة أسبوعك. أيام القوة 14 دقيقة: إحماء ثم ثلاث جولات من أربعة تمارين ثم تهدئة. وأيام الكارديو 11 دقيقة، مأخوذة من جلسة رفعت اللياقة الهوائية نحو 7% في ستة أسابيع')} ({cite('archila', l)}). {_('Easy days are 5 minutes of gentle movement.', 'والأيام الخفيفة 5 دقائق من الحركة اللطيفة.')}</p>
 <h2>{_('Three rules that make 15 minutes count', 'ثلاث قواعد لتستفيد من 15 دقيقة')}</h2>
@@ -320,7 +320,7 @@ def build(l):
 
     # ----- about -----
     body = f'''<main><section class="band"><div class="in"><div class="txt2">
-<h2>{_('Who built it', 'من أعدّه')}</h2><p>{_('Fifteen at home was built by <a href="https://alioh.com">Ali Alohali</a>, who wanted a simple daily workout to do at home. It is free, has no sign-up, and the code is <a href="https://github.com/alioh/fifteen-at-home">open on GitHub</a>.', 'أعدّ الموقع <a href="https://alioh.com">علي العوهلي</a> لأنه أراد تمريناً يومياً بسيطاً يؤديه في البيت. الموقع مجاني وبدون تسجيل، و<a href="https://github.com/alioh/fifteen-at-home">الكود متاح على GitHub</a>.')}</p>
+<h2>{_('Who built it', 'من أعدّه')}</h2><p>{_('Fifteen at home was built by <a href="https://alioh.com">alioh.com</a> as a simple daily workout to do at home. It is free, has no sign-up, and the code is <a href="https://github.com/alioh/fifteen-at-home">open on GitHub</a>.', 'هذا الموقع من إعداد <a href="https://alioh.com">alioh.com</a>، ليكون تمريناً يومياً بسيطاً في البيت. الموقع مجاني وبدون تسجيل، و<a href="https://github.com/alioh/fifteen-at-home">الكود متاح على GitHub</a>.')}</p>
 <h2>{_('How the plans were designed', 'كيف صُممت الخطط')}</h2><p>{_('Each part follows published research where possible:', 'كل جزء يستند إلى أبحاث منشورة قدر الإمكان:')}</p><ul>
 <li><b>{_('Cardio days', 'أيام الكارديو')}</b> {_('copy an 11-minute session that raised aerobic fitness by about 7% in six weeks', 'مأخوذة من جلسة مدتها 11 دقيقة رفعت اللياقة الهوائية نحو 7% في ستة أسابيع')} {c('archila')}.</li>
 <li><b>{_('Strength days', 'أيام القوة')}</b> {_('use harder versions or heavier dumbbells over time, an approach that matched barbell training for squats', 'تعتمد على نسخ أصعب أو دمبل أثقل مع الوقت، وهي طريقة ساوت التدريب بالبار في السكوات')} {c('wei')} {_('and light bench pressing for push-ups', 'والبنش الخفيف في الضغط')} {c('kikuchi')}.</li>
@@ -343,9 +343,9 @@ write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 def section(l): return '\n'.join(f'- [{n}]({url(p, l)}): {d}' for p, pl, t, d, n in PAGES if pl == l)
 write('llms.txt', f'''# Fifteen at home (15 دقيقة في البيت)
 
-> A free website with 15-minute home workouts in English and Arabic. It builds a weekly plan for losing weight or building muscle, with dumbbells or no equipment, and includes animated exercise guides, a workout timer and progress tracking saved in the browser. Built by Ali Alohali (https://alioh.com). Last reviewed {REVIEWED}.
+> A free website with 15-minute home workouts in English and Arabic. It builds a weekly plan for losing weight or building muscle, with dumbbells or no equipment, and includes animated exercise guides, a workout timer and progress tracking saved in the browser. Built by alioh.com (https://alioh.com). Last reviewed {REVIEWED}.
 
-> موقع مجاني لتمارين منزلية مدتها 15 دقيقة بالعربية والإنجليزية. يبني خطة أسبوعية لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات، مع رسوم متحركة لكل تمرين ومؤقت ومتابعة للتقدّم محفوظة في المتصفح. إعداد علي العوهلي (https://alioh.com). آخر مراجعة {REVIEWED}.
+> موقع مجاني لتمارين منزلية مدتها 15 دقيقة بالعربية والإنجليزية. يبني خطة أسبوعية لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات، مع رسوم متحركة لكل تمرين ومؤقت ومتابعة للتقدّم محفوظة في المتصفح. إعداد alioh.com (https://alioh.com). آخر مراجعة {REVIEWED}.
 
 Key facts:
 - Lose-weight week: 3 strength days, 3 cardio days, 1 easy day. Build-muscle week: 4 strength days, 1 cardio day, 2 easy days.

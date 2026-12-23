@@ -1,8 +1,8 @@
 # Fifteen at home (15 دقيقة في البيت)
 
-> A free website with 15-minute home workouts in English and Arabic. It builds a weekly plan for losing weight or building muscle, with dumbbells or no equipment, and includes animated exercise guides, a workout timer and progress tracking saved in the browser. Built by Ali Alohali (https://alioh.com). Last reviewed 2026-12-23.
+> A free website with 15-minute home workouts in English and Arabic. It builds a weekly plan for losing weight or building muscle, with dumbbells or no equipment, and includes animated exercise guides, a workout timer and progress tracking saved in the browser. Built by alioh.com (https://alioh.com). Last reviewed 2026-12-23.
 
-> موقع مجاني لتمارين منزلية مدتها 15 دقيقة بالعربية والإنجليزية. يبني خطة أسبوعية لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات، مع رسوم متحركة لكل تمرين ومؤقت ومتابعة للتقدّم محفوظة في المتصفح. إعداد علي العوهلي (https://alioh.com). آخر مراجعة 2026-12-23.
+> موقع مجاني لتمارين منزلية مدتها 15 دقيقة بالعربية والإنجليزية. يبني خطة أسبوعية لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات، مع رسوم متحركة لكل تمرين ومؤقت ومتابعة للتقدّم محفوظة في المتصفح. إعداد alioh.com (https://alioh.com). آخر مراجعة 2026-12-23.
 
 Key facts:
 - Lose-weight week: 3 strength days, 3 cardio days, 1 easy day. Build-muscle week: 4 strength days, 1 cardio day, 2 easy days.

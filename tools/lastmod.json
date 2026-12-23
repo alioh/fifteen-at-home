@@ -1,242 +1,242 @@
 {
  "": {
   "date": "2026-12-23",
-  "hash": "989362dee4ddbe60ddc8d9ccceef191e"
+  "hash": "b6ee6e8edfa0436dd978a9ff06319927"
  },
  "about/": {
   "date": "2026-12-23",
-  "hash": "c37e5a2d421eb9894be3d03b454c1e7c"
+  "hash": "fecad1a56e21af86b0dff85bcb1f1b5e"
  },
  "ar/": {
   "date": "2026-12-23",
-  "hash": "ecf0e64c7f73ae4877cae14b70db2794"
+  "hash": "b2bff8e9c8e1d1cf3cfadb596a013fcf"
  },
  "ar/about/": {
   "date": "2026-12-23",
-  "hash": "91e15d43841953bd57c9323cecd4f6f7"
+  "hash": "e8d71f5a30c6b9d1a1cb53f04f8f5ae3"
  },
  "ar/build-muscle/": {
   "date": "2026-12-23",
-  "hash": "71d02aa50c4704b9a646e79153bb231e"
+  "hash": "4302ae6b9676d450bf4e4af18600dc98"
  },
  "ar/exercises/": {
   "date": "2026-12-23",
-  "hash": "495e1fab00b0456b54266264e23aecb2"
+  "hash": "faf165cc3a939f9a73655284592e2ccc"
  },
  "ar/exercises/burpee/": {
   "date": "2026-12-23",
-  "hash": "5fb76dc3679c9bdbdd3e7aa08164bd28"
+  "hash": "dec263c5fb94273ceb773256c9ff2085"
  },
  "ar/exercises/cat-cow/": {
   "date": "2026-12-23",
-  "hash": "9dca44f54a33a603a29c19feefb351fa"
+  "hash": "2066412fecd7aff0c20b255128d96bb9"
  },
  "ar/exercises/dead-bug/": {
   "date": "2026-12-23",
-  "hash": "cced5b207b7f1f9442e29445d89cd7d1"
+  "hash": "fe78c57eaff5c661e2b64c90a3e31c78"
  },
  "ar/exercises/dumbbell-deadlift/": {
   "date": "2026-12-23",
-  "hash": "5371637327f3be7025b920318a19b834"
+  "hash": "da9da6c52ac1ca8a6d7f32d0e027e023"
  },
  "ar/exercises/dumbbell-floor-press/": {
   "date": "2026-12-23",
-  "hash": "77dd3f0cb75dd12b666f9a1f4f94259e"
+  "hash": "a3f2aac283472531bb05e64c3bf13fcb"
  },
  "ar/exercises/dumbbell-overhead-press/": {
   "date": "2026-12-23",
-  "hash": "9426a57fc94e45c79829caa3c24ff141"
+  "hash": "bfe12f4facf1205ce742bcded44cba8a"
  },
  "ar/exercises/dumbbell-reverse-lunge/": {
   "date": "2026-12-23",
-  "hash": "01f1929775a4e06af3593fb4b16e1e51"
+  "hash": "792f688c74cbbf3e3fc759349a45e88f"
  },
  "ar/exercises/dumbbell-row/": {
   "date": "2026-12-23",
-  "hash": "b5d34c1eca9ac5d691dc58877990380d"
+  "hash": "2b2d5a6c9fe7b86a855d372466940429"
  },
  "ar/exercises/floor-pull-down/": {
   "date": "2026-12-23",
-  "hash": "d19c89e44189ef1c6a630b357016da00"
+  "hash": "34ab1f4f9b29ba1658ff9db0137751eb"
  },
  "ar/exercises/glute-bridge/": {
   "date": "2026-12-23",
-  "hash": "ce31eae034bd0088fe221a0903fd9936"
+  "hash": "1a955065b711d83b12f05aa72e86d122"
  },
  "ar/exercises/goblet-squat/": {
   "date": "2026-12-23",
-  "hash": "d5de0634d63630cc3644f344e8c34a10"
+  "hash": "485b8f05777802089c90dcade0573757"
  },
  "ar/exercises/high-knees/": {
   "date": "2026-12-23",
-  "hash": "a6e6e08fe67d78e3a8167c4acb3466f1"
+  "hash": "028bb7d155a97f0a1a99237d373990e8"
  },
  "ar/exercises/hip-flexor-stretch/": {
   "date": "2026-12-23",
-  "hash": "3302743378efe4179ffda41a2a277c45"
+  "hash": "db63d8d5af99c1d28a9d2dcd9801f171"
  },
  "ar/exercises/jumping-jacks/": {
   "date": "2026-12-23",
-  "hash": "58ff3736dc93d3a91bb6e9e460ca6233"
+  "hash": "8f998f3fbc7cca40a9baf007029b8f0b"
  },
  "ar/exercises/march-in-place/": {
   "date": "2026-12-23",
-  "hash": "d6f52e365fb5a20364b3e79ed5b866ad"
+  "hash": "77601b7f1a72ec84eacdbefda0d90ed6"
  },
  "ar/exercises/pike-push-up/": {
   "date": "2026-12-23",
-  "hash": "6844ac9ea0ed5e16cef1eb7663ab7c81"
+  "hash": "07a27990e7fcb8728f3d88ecd68e3b1d"
  },
  "ar/exercises/plank/": {
   "date": "2026-12-23",
-  "hash": "247b951bcb5ebe25eeec1cb82cbf0e3e"
+  "hash": "85a3695461d23516ba466966d5f911d6"
  },
  "ar/exercises/push-up/": {
   "date": "2026-12-23",
-  "hash": "a3c5758e1ce7c947392efb79e1f0a5e1"
+  "hash": "23de048770727fcc3ddb67dc69fcc0f2"
  },
  "ar/exercises/reverse-lunge/": {
   "date": "2026-12-23",
-  "hash": "be6e83cbe32dba0a32c351016cd18c04"
+  "hash": "539555616ccb0596975f1cd93fbc0646"
  },
  "ar/exercises/split-squat-jump/": {
   "date": "2026-12-23",
-  "hash": "11be2d7de59e31611dd470dc9af16add"
+  "hash": "1b16626fa022bf7fd5b5bda1c0efb241"
  },
  "ar/exercises/split-squat/": {
   "date": "2026-12-23",
-  "hash": "642e7760a12a3ffafb60988031e5a352"
+  "hash": "7f31393cb905605525ee19f9868eb6ed"
  },
  "ar/exercises/squat-jump/": {
   "date": "2026-12-23",
-  "hash": "08e45725cc35a9971a6e3f05b11a148d"
+  "hash": "f167ec6152e1c65febac5e9227aa7976"
  },
  "ar/exercises/squat/": {
   "date": "2026-12-23",
-  "hash": "9bb19b49b02a0ec87690bb75b0955489"
+  "hash": "73a1b16e520976b31b9c05356ee6f61e"
  },
  "ar/exercises/standing-toe-reach/": {
   "date": "2026-12-23",
-  "hash": "0207be2ea21cfa891f3286d6159ebcbf"
+  "hash": "3fbf7b814688290335314d9ac46e9424"
  },
  "ar/faq/": {
   "date": "2026-12-23",
-  "hash": "bf3d719010711321254422f4a637c0f4"
+  "hash": "a3ea76bf81f9ec0d7405d75ed38e4675"
  },
  "ar/lose-weight/": {
   "date": "2026-12-23",
-  "hash": "f6700db1d70f83b1717ae5230b4e7ea2"
+  "hash": "e460c5165003f676415e2e54ce4cf12e"
  },
  "build-muscle/": {
   "date": "2026-12-23",
-  "hash": "60b2bc51311887119349f751c178f625"
+  "hash": "9485b68888d14322f4ffd1fb1d4f45eb"
  },
  "exercises/": {
   "date": "2026-12-23",
-  "hash": "22687312ec51681d58e806dc87508850"
+  "hash": "b8716dcfcd6708b5b6ed29569655a066"
  },
  "exercises/burpee/": {
   "date": "2026-12-23",
-  "hash": "128c33155d0d313887164e4fd74b556f"
+  "hash": "8b1e9be0a97d28174efb050f5534c423"
  },
  "exercises/cat-cow/": {
   "date": "2026-12-23",
-  "hash": "9e897410e57833e72e5a7c1189778935"
+  "hash": "49823b7e4dc9567599e30d618a809cf7"
  },
  "exercises/dead-bug/": {
   "date": "2026-12-23",
-  "hash": "a24f526d3e644767c029d8a319705672"
+  "hash": "3ae4587dd9695ba9eab700e119dc726b"
  },
  "exercises/dumbbell-deadlift/": {
   "date": "2026-12-23",
-  "hash": "390f8dcf2d60998bee38fece3342bc93"
+  "hash": "1e5034a33069b03f6c949b422eac667b"
  },
  "exercises/dumbbell-floor-press/": {
   "date": "2026-12-23",
-  "hash": "d1c038f66fa1e7c9ea75770232118dec"
+  "hash": "6afd564c90066d51973f03abe4a40af6"
  },
  "exercises/dumbbell-overhead-press/": {
   "date": "2026-12-23",
-  "hash": "548ad0a66e2d517c6d98ddc37f48af4f"
+  "hash": "b17ba6f5ad4b061811e994773d03c90b"
  },
  "exercises/dumbbell-reverse-lunge/": {
   "date": "2026-12-23",
-  "hash": "d69d3e2c1ad1bd4dcfdd802736ef0164"
+  "hash": "468c8a0de909d8d172bfd2e205a0be46"
  },
  "exercises/dumbbell-row/": {
   "date": "2026-12-23",
-  "hash": "a018f6e5f4bdaa1d65342b5eade79899"
+  "hash": "9ee9a06014bae491e83a6d4c5947ae69"
  },
  "exercises/floor-pull-down/": {
   "date": "2026-12-23",
-  "hash": "44052fac5d336676db8d4afc33f703b4"
+  "hash": "24c0a83c025d9c4cea96769a8508c789"
  },
  "exercises/glute-bridge/": {
   "date": "2026-12-23",
-  "hash": "b88b72b144e9a925178c2aa7b142f4ea"
+  "hash": "c7775b92f4afbd395ed28ecb074d8ce9"
  },
  "exercises/goblet-squat/": {
   "date": "2026-12-23",
-  "hash": "5426e0dbe1fa1564cd6f2db02acb925e"
+  "hash": "22e6905292dc471347b6354ceddcb848"
  },
  "exercises/high-knees/": {
   "date": "2026-12-23",
-  "hash": "ec17f3c589fc48fc775387eb98ed7f50"
+  "hash": "cb26eb370fce5224be165b396658a333"
  },
  "exercises/hip-flexor-stretch/": {
   "date": "2026-12-23",
-  "hash": "55ed679fb65e4db7ae4b154870961a26"
+  "hash": "d294bf14d99cffd2d09e9da43feea133"
  },
  "exercises/jumping-jacks/": {
   "date": "2026-12-23",
-  "hash": "681643fa24bd8578bae0a0b522c7070e"
+  "hash": "dd441a1907af683f0241f25b6d72e2a0"
  },
  "exercises/march-in-place/": {
   "date": "2026-12-23",
-  "hash": "2b199746d3facb1bddb826b3ca3414fe"
+  "hash": "0283a463f35d42ac8ce3f65c315eec84"
  },
  "exercises/pike-push-up/": {
   "date": "2026-12-23",
-  "hash": "d17217f65f0f3aa42c1ab9911778dbab"
+  "hash": "48fa991bf0332e85baa22e0989522d0d"
  },
  "exercises/plank/": {
   "date": "2026-12-23",
-  "hash": "5403033f48c7fcc47afd2fbce91a2a18"
+  "hash": "0e709dce32acae3f6b30501839e8963a"
  },
  "exercises/push-up/": {
   "date": "2026-12-23",
-  "hash": "e7805f5e0b4fc332c247a7d54131d96a"
+  "hash": "3578d9c9ebf43fcc1d3cb148590437f1"
  },
  "exercises/reverse-lunge/": {
   "date": "2026-12-23",
-  "hash": "56c79f9b430fb20302891174e49fc0fe"
+  "hash": "97df32d68a99a8ba72baab6687107b0a"
  },
  "exercises/split-squat-jump/": {
   "date": "2026-12-23",
-  "hash": "b3036cb200e28eb9ba95ac8de652cb02"
+  "hash": "19e342ac279ce882fb6ab0d14a915a31"
  },
  "exercises/split-squat/": {
   "date": "2026-12-23",
-  "hash": "f9f1a3d9773cf2919ba8e12f797bff94"
+  "hash": "c10a6d88aea42b58e745af0413576699"
  },
  "exercises/squat-jump/": {
   "date": "2026-12-23",
-  "hash": "795e86bdbfd3d1691e080da71f62c054"
+  "hash": "54159dda7300927787d51f0e78c5597b"
  },
  "exercises/squat/": {
   "date": "2026-12-23",
-  "hash": "0a6e9adf2aabbc4b759d8e0230a254b3"
+  "hash": "449c53edcb1a445744f4e97699f66d3f"
  },
  "exercises/standing-toe-reach/": {
   "date": "2026-12-23",
-  "hash": "f84afe84195f4aba751cb0c297e74399"
+  "hash": "2af78610a7dfad5fe323ad2a5b6b8437"
  },
  "faq/": {
   "date": "2026-12-23",
-  "hash": "a10c297c7384668a10dd679df7eea3d3"
+  "hash": "a8e45dec140a9e8c6df35b151962b296"
  },
  "lose-weight/": {
   "date": "2026-12-23",
-  "hash": "602b8cc74bc01b0fc527efbce0a8ab15"
+  "hash": "119f482428350301771632b6c83ea73a"
  }
 }
