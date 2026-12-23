@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://alioh.github.io/fifteen-at-home/"><b>Open the site</b></a>
   ·
-  <a href="https://alioh.github.io/fifteen-at-home/?lang=ar">العربية</a>
+  <a href="https://alioh.github.io/fifteen-at-home/ar/">العربية</a>
 </p>
 
 ---
@@ -22,7 +22,7 @@ A free, simple site for training at home in about 15 minutes a day. Choose your 
 - **Progress:** log your weight, waist, push-ups and plank, and see how they change.
 - **Tips:** short advice for your goal, with links to the studies behind it.
 
-Works in English and Arabic. Your data stays in your browser only and is never sent to a server.
+Works in English and Arabic. Your data stays in your browser only and is never sent to a server. The site uses Google Analytics only to count visits.
 
 This is general fitness information, not medical advice. Check with a doctor first if you have a health condition.
 
@@ -31,7 +31,10 @@ This is general fitness information, not medical advice. Check with a doctor fir
 | File | Purpose |
 |---|---|
 | `index.html` | The complete site (data, styles and script in one file) |
-| `logo.svg` | Logo |
+| `ar/index.html` | Arabic page, built from `index.html` |
+| `tools/` | Script that builds the Arabic page. Run `python tools/build_ar.py` after editing `index.html` |
+| `logo.svg`, `og.png` | Logo and social preview image |
+| `sitemap.xml` | List of pages for search engines |
 
 Use `?lang=en` or `?lang=ar` to open in a specific language.
 
