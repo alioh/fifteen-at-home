@@ -49,6 +49,7 @@ SRC = {
  'spot': ('Spot-reduction review 2022', 'https://doi.org/10.5114/HM.2022.110373', 'training one area and local fat, 13 studies', 'تمرين منطقة واحدة والدهون الموضعية، 13 دراسة'),
  'jayedi': ('Jayedi 2024, JAMA Network Open', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11672165/', 'aerobic exercise, weight and waist, 116 trials', 'التمارين الهوائية والوزن والخصر، 116 تجربة'),
  'lean': ('Resistance exercise during weight loss, 2025 review', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12406911/', 'keeping muscle while losing weight', 'الحفاظ على العضلات أثناء نقص الوزن'),
+ 'murphy': ('Murphy 2022', 'https://pubmed.ncbi.nlm.nih.gov/34623696/', 'strength training while eating less, and muscle gain', 'تمارين القوة مع تقليل الأكل وأثرها على بناء العضلات'),
  'cdc': ('CDC: Steps for losing weight', 'https://www.cdc.gov/healthy-weight-growth/losing-weight', 'steady weight loss', 'نقص الوزن التدريجي'),
  'who': ('WHO 2020 physical activity guidelines', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/', 'how much activity adults need', 'مقدار النشاط الذي يحتاجه البالغون'),
 }
@@ -65,6 +66,9 @@ FAQ = [
  ("How do I lose belly fat at home?", "كيف أتخلص من دهون البطن في البيت؟",
   "You can't choose where fat comes off, so belly exercises alone won't do it. Eat a little less, walk at least 150 minutes a week, and do strength training to protect your muscle. Your waist shrinks as your whole body loses fat.",
   "لا يمكنك اختيار المكان الذي تنقص منه الدهون، لذلك لا تكفي تمارين البطن وحدها. كُل أقل قليلاً، وامشِ 150 دقيقة على الأقل أسبوعياً، ومارس تمارين القوة لحماية عضلاتك. ينقص خصرك عندما تنقص دهون جسمك كله.", ['spot', 'jayedi', 'lean']),
+ ("Can I lose weight and build muscle at the same time?", "هل يمكن إنقاص الوزن وبناء العضلات في الوقت نفسه؟",
+  "Yes, but more slowly than doing one at a time. It is most realistic if you are new to training or have weight to lose. Train strength four days a week, have protein at each meal and eat only a little less, because in a review of trials cutting about 500 calories a day stopped muscle gain. Choose \"Lose weight and build muscle\" when you set up your plan.",
+  "نعم، لكن أبطأ من التركيز على هدف واحد. وهو أقرب للتحقق إذا كنت مبتدئاً أو لديك وزن زائد. مارس تمارين القوة أربعة أيام أسبوعياً، وتناول البروتين في كل وجبة، وكُل أقل قليلاً فقط، ففي مراجعة لعدة تجارب أوقف تقليل نحو 500 سعرة يومياً زيادة العضلات. اختر \"إنقاص الوزن وبناء العضلات معاً\" عند تجهيز خطتك.", ['murphy', 'morton']),
  ("How fast should I lose weight?", "ما السرعة المناسبة لإنقاص الوزن؟",
   "About 0.5 to 1 kg a week. People who lose weight steadily are more likely to keep it off, and losing it faster can cost you muscle.",
   "نحو نصف كيلو إلى كيلو في الأسبوع. من ينقص وزنه بالتدريج يحافظ على النتيجة غالباً، والسرعة الزائدة قد تُفقدك عضلات.", ['cdc']),
@@ -72,8 +76,8 @@ FAQ = [
   "No. Choose \"No equipment\" and every workout uses your body weight, with a sturdy chair for some versions. If you have dumbbells, the plan uses them and trains your upper back better.",
   "لا. اختر \"بدون أدوات\" لتكون كل التمارين بوزن جسمك، مع كرسي ثابت لبعض النسخ. وإذا كان لديك دمبل فالخطة تستخدمه وتمرّن أعلى ظهرك بشكل أفضل.", []),
  ("What does the weekly plan look like?", "كيف تكون الخطة الأسبوعية؟",
-  "To lose weight: three strength days, three cardio days and one easy day. To build muscle: four strength days, one cardio day and two easy days. Strength takes 14 minutes, cardio 11 and easy days 5.",
-  "لإنقاص الوزن: ثلاثة أيام قوة وثلاثة أيام كارديو ويوم خفيف. لبناء العضلات: أربعة أيام قوة ويوم كارديو ويومان خفيفان. مدة القوة 14 دقيقة والكارديو 11 دقيقة واليوم الخفيف 5 دقائق.", []),
+  "To lose weight: three strength days, three cardio days and one easy day. To build muscle: four strength days, one cardio day and two easy days. To do both: four strength days, two cardio days and one easy day. Strength takes 14 minutes, cardio 11 and easy days 5.",
+  "لإنقاص الوزن: ثلاثة أيام قوة وثلاثة أيام كارديو ويوم خفيف. لبناء العضلات: أربعة أيام قوة ويوم كارديو ويومان خفيفان. وللهدفين معاً: أربعة أيام قوة ويوما كارديو ويوم خفيف. مدة القوة 14 دقيقة والكارديو 11 دقيقة واليوم الخفيف 5 دقائق.", []),
  ("How heavy should my dumbbells be?", "كم يجب أن يكون وزن الدمبل؟",
   "Pick a weight you can lift 8 to 15 times with good form, stopping when you could still do one to three more. When a set feels easy, go up by 1 or 2 kg.",
   "اختر وزناً ترفعه 8 إلى 15 مرة بأداء صحيح، وتوقف وأنت قادر على تكرار إلى ثلاثة تكرارات إضافية. وعندما تصبح الجولة سهلة زد الوزن 1 إلى 2 كغ.", ['refalo']),
@@ -344,7 +348,7 @@ write('llms.txt', f'''# Fifteen at home (15 دقيقة في البيت)
 > موقع مجاني لتمارين منزلية مدتها 15 دقيقة بالعربية والإنجليزية. يبني خطة أسبوعية لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات، مع رسوم متحركة لكل تمرين ومؤقت ومتابعة للتقدّم محفوظة في المتصفح. إعداد alioh.com (https://alioh.com). آخر مراجعة {REVIEWED}.
 
 Key facts:
-- Lose-weight week: 3 strength days, 3 cardio days, 1 easy day. Build-muscle week: 4 strength days, 1 cardio day, 2 easy days.
+- Lose-weight week: 3 strength days, 3 cardio days, 1 easy day. Build-muscle week: 4 strength days, 1 cardio day, 2 easy days. Both goals together: 4 strength days, 2 cardio days, 1 easy day.
 - Strength sessions take 14 minutes, cardio 11 and easy days 5.
 - You cannot choose where fat comes off. Belly fat falls as the whole body loses fat, mainly through food, walking and strength training.
 - Many of the studies used were small, and this exact weekly schedule has not been tested as a whole. The content has not been reviewed by a doctor or a certified trainer.

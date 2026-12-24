@@ -1070,6 +1070,9 @@
   "What does the weekly plan look like?": "كيف تكون الخطة الأسبوعية؟",
   "To lose weight: three strength days, three cardio days and one easy day. To build muscle: four strength days, one cardio day and two easy days. Strength takes 14 minutes, cardio 11 and easy days 5.": "لإنقاص الوزن: ثلاثة أيام قوة وثلاثة أيام كارديو ويوم خفيف. لبناء العضلات: أربعة أيام قوة ويوم كارديو ويومان خفيفان. مدة القوة 14 دقيقة والكارديو 11 دقيقة واليوم الخفيف 5 دقائق.",
   "Is it free, and where is my data saved?": "هل الموقع مجاني، وأين تُحفظ بياناتي؟",
-  "It is free and needs no sign-up. Your weight, waist and workouts are saved only in your browser. The site uses Google Analytics to count visits.": "الموقع مجاني ولا يحتاج إلى تسجيل. وزنك وخصرك وتمارينك تُحفظ في متصفحك فقط. ويستخدم الموقع Google Analytics لإحصاء الزيارات."
+  "It is free and needs no sign-up. Your weight, waist and workouts are saved only in your browser. The site uses Google Analytics to count visits.": "الموقع مجاني ولا يحتاج إلى تسجيل. وزنك وخصرك وتمارينك تُحفظ في متصفحك فقط. ويستخدم الموقع Google Analytics لإحصاء الزيارات.",
+  "Lose weight and build muscle": "إنقاص الوزن وبناء العضلات معاً",
+  "Eat a little less, not a lot. A big cut stops muscle growth.": "كُل أقل قليلاً لا كثيراً، فالتقليل الكبير يوقف نمو العضلات.",
+  "Aim to lose about 0.25–0.5 kg a week. Your waist and strength show progress better than the scale.": "استهدف إنقاص ربع كيلو إلى نصف كيلو أسبوعياً. خصرك وقوتك يوضحان تقدمك أفضل من الميزان."
  }
 }

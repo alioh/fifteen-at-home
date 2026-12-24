@@ -14,7 +14,7 @@
 
 ## Overview
 
-A free, simple site for training at home in about 15 minutes a day. Choose your goal (lose weight or build muscle) and what you have (dumbbells or no equipment), and it builds your week.
+A free, simple site for training at home in about 15 minutes a day. Choose your goal (lose weight, build muscle, or both) and what you have (dumbbells or no equipment), and it builds your week.
 
 **What you can do**
 - **Today:** start a guided session with a timer, and tick off your workout, walk and food.

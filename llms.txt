@@ -5,7 +5,7 @@
 > موقع مجاني لتمارين منزلية مدتها 15 دقيقة بالعربية والإنجليزية. يبني خطة أسبوعية لإنقاص الوزن أو بناء العضلات، بالدمبل أو بدون أدوات، مع رسوم متحركة لكل تمرين ومؤقت ومتابعة للتقدّم محفوظة في المتصفح. إعداد alioh.com (https://alioh.com). آخر مراجعة 2026-12-23.
 
 Key facts:
-- Lose-weight week: 3 strength days, 3 cardio days, 1 easy day. Build-muscle week: 4 strength days, 1 cardio day, 2 easy days.
+- Lose-weight week: 3 strength days, 3 cardio days, 1 easy day. Build-muscle week: 4 strength days, 1 cardio day, 2 easy days. Both goals together: 4 strength days, 2 cardio days, 1 easy day.
 - Strength sessions take 14 minutes, cardio 11 and easy days 5.
 - You cannot choose where fat comes off. Belly fat falls as the whole body loses fat, mainly through food, walking and strength training.
 - Many of the studies used were small, and this exact weekly schedule has not been tested as a whole. The content has not been reviewed by a doctor or a certified trainer.
@@ -93,5 +93,6 @@ Safety: Check with a doctor before starting if you are pregnant or have a heart,
 - [Spot-reduction review 2022](https://doi.org/10.5114/HM.2022.110373): training one area and local fat, 13 studies
 - [Jayedi 2024, JAMA Network Open](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11672165/): aerobic exercise, weight and waist, 116 trials
 - [Resistance exercise during weight loss, 2025 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12406911/): keeping muscle while losing weight
+- [Murphy 2022](https://pubmed.ncbi.nlm.nih.gov/34623696/): strength training while eating less, and muscle gain
 - [CDC: Steps for losing weight](https://www.cdc.gov/healthy-weight-growth/losing-weight): steady weight loss
 - [WHO 2020 physical activity guidelines](https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/): how much activity adults need
